@@ -6,6 +6,8 @@
   - [ComponentAdded](./ComponentAdded)
   - [ComponentIdentifier](./ComponentIdentifier)
   - [ComponentRemoved](./ComponentRemoved)
+  - [ComponentsBuilder.Context](./ComponentsBuilder.Context)
+  - [ComponentsBuilderPreview](./ComponentsBuilderPreview)
   - [DefaultCodingStrategy](./DefaultCodingStrategy)
   - [DynamicCodingKey](./DynamicCodingKey)
   - [Entity](./Entity)
@@ -32,7 +34,6 @@
   - [StringHashing](./StringHashing)
   - [UnorderedSparseSet](./UnorderedSparseSet)
   - [UnorderedSparseSet.ElementIterator](./UnorderedSparseSet.ElementIterator)
-  - [UnorderedSparseSet.Entry](./UnorderedSparseSet.Entry)
 
 </details>
 
@@ -56,6 +57,7 @@
 <summary>Global Typealiases</summary>
 
   - [ComponentTypeHash](./ComponentTypeHash)
+  - [ComponentsBuilder](./ComponentsBuilder)
   - [EntityComponentHash](./EntityComponentHash)
   - [Family1](./Family1)
   - [Family2](./Family2)
@@ -68,7 +70,7 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [hash(combine:)](./hash\(combine:\))
-  - [hash(combine:\_:)](./hash\(combine:_:\))
+  - [hash(combine:​)](./hash\(combine:​\))
+  - [hash(combine:​\_:​)](./hash\(combine:​_:​\))
 
 </details>

@@ -1,7 +1,7 @@
 # Entity.ComponentsIterator
 
 ``` swift
-public struct ComponentsIterator: IteratorProtocol
+public struct ComponentsIterator:​ IteratorProtocol
 ```
 
 ## Inheritance

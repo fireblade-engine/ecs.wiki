@@ -1,7 +1,7 @@
 # NexusEventDelegate
 
 ``` swift
-public protocol NexusEventDelegate: class
+public protocol NexusEventDelegate:​ class
 ```
 
 ## Inheritance
@@ -10,14 +10,14 @@ public protocol NexusEventDelegate: class
 
 ## Requirements
 
-## nexusEvent(\_:)
+## nexusEvent(\_:​)
 
 ``` swift
-func nexusEvent(_ event: NexusEvent)
+func nexusEvent(_ event:​ NexusEvent)
 ```
 
-## nexusNonFatalError(\_:)
+## nexusNonFatalError(\_:​)
 
 ``` swift
-func nexusNonFatalError(_ message: String)
+func nexusNonFatalError(_ message:​ String)
 ```

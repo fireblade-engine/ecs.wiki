@@ -1,7 +1,7 @@
 # Requires2
 
 ``` swift
-public struct Requires2<A, B>: FamilyRequirementsManaging where A: Component, B: Component
+public struct Requires2<A, B>:​ FamilyRequirementsManaging where A:​ Component, B:​ Component
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct Requires2<A, B>: FamilyRequirementsManaging where A: Component, B:
 
 ## Initializers
 
-### `init(_:)`
+### `init(_:​)`
 
 ``` swift
-public init(_ components: (A.Type, B.Type))
+public init(_ components:​ (A.Type, B.Type))
 ```
 
 ## Properties
@@ -21,31 +21,31 @@ public init(_ components: (A.Type, B.Type))
 ### `componentTypes`
 
 ``` swift
-let componentTypes: [Component.Type]
+let componentTypes:​ [Component.Type]
 ```
 
 ## Methods
 
-### `components(nexus:entityId:)`
+### `components(nexus:​entityId:​)`
 
 ``` swift
-public static func components(nexus: Nexus, entityId: EntityIdentifier) -> (A, B)
+public static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (A, B)
 ```
 
-### `entityAndComponents(nexus:entityId:)`
+### `entityAndComponents(nexus:​entityId:​)`
 
 ``` swift
-public static func entityAndComponents(nexus: Nexus, entityId: EntityIdentifier) -> (Entity, A, B)
+public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Entity, A, B)
 ```
 
-### `relativesDescending(nexus:parentId:childId:)`
+### `relativesDescending(nexus:​parentId:​childId:​)`
 
 ``` swift
-public static func relativesDescending(nexus: Nexus, parentId: EntityIdentifier, childId: EntityIdentifier) -> (parent: (A, B), child: (A, B))
+public static func relativesDescending(nexus:​ Nexus, parentId:​ EntityIdentifier, childId:​ EntityIdentifier) -> (parent:​ (A, B), child:​ (A, B))
 ```
 
-### `createMember(nexus:components:)`
+### `createMember(nexus:​components:​)`
 
 ``` swift
-public static func createMember(nexus: Nexus, components: (A, B)) -> Entity
+public static func createMember(nexus:​ Nexus, components:​ (A, B)) -> Entity
 ```

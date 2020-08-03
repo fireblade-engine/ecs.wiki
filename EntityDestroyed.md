@@ -1,7 +1,7 @@
 # EntityDestroyed
 
 ``` swift
-public struct EntityDestroyed: NexusEvent
+public struct EntityDestroyed:​ NexusEvent
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct EntityDestroyed: NexusEvent
 ### `entityId`
 
 ``` swift
-let entityId: EntityIdentifier
+let entityId:​ EntityIdentifier
 ```

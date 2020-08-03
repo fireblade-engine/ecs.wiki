@@ -21,7 +21,7 @@ public convenience init()
 ### `numComponents`
 
 ``` swift
-var numComponents: Int
+var numComponents:​ Int
 ```
 
 ### `numEntities`
@@ -29,136 +29,236 @@ var numComponents: Int
 Number of entities in nexus.
 
 ``` swift
-var numEntities: Int
+var numEntities:​ Int
 ```
 
 ### `numFamilies`
 
 ``` swift
-var numFamilies: Int
+var numFamilies:​ Int
 ```
 
 ### `codingStrategy`
 
 ``` swift
-var codingStrategy: CodingStrategy
+var codingStrategy:​ CodingStrategy
 ```
 
 ### `delegate`
 
 ``` swift
-var delegate: NexusEventDelegate?
+var delegate:​ NexusEventDelegate?
 ```
 
 ### `debugDescription`
 
 ``` swift
-var debugDescription: String
+var debugDescription:​ String
 ```
 
 ## Methods
 
-### `family(requires:excludesAll:)`
+### `family(requires:​excludesAll:​)`
 
 ``` swift
-public func family<A>(requires componentA: A.Type, excludesAll excludedComponents: Component.Type) -> Family1<A> where A: Component
+public func family<A>(requires componentA:​ A.Type, excludesAll excludedComponents:​ Component.Type) -> Family1<A> where A:​ Component
 ```
 
-### `family(requiresAll:_:excludesAll:)`
+### `family(requiresAll:​_:​excludesAll:​)`
 
 ``` swift
-public func family<A, B>(requiresAll componentA: A.Type, _ componentB: B.Type, excludesAll excludedComponents: Component.Type) -> Family2<A, B> where A: Component, B: Component
+public func family<A, B>(requiresAll componentA:​ A.Type, _ componentB:​ B.Type, excludesAll excludedComponents:​ Component.Type) -> Family2<A, B> where A:​ Component, B:​ Component
 ```
 
-### `family(requiresAll:_:_:excludesAll:)`
+### `family(requiresAll:​_:​_:​excludesAll:​)`
 
 ``` swift
-public func family<A, B, C>(requiresAll componentA: A.Type, _ componentB: B.Type, _ componentC: C.Type, excludesAll excludedComponents: Component.Type) -> Family3<A, B, C> where A: Component, B: Component, C: Component
+public func family<A, B, C>(requiresAll componentA:​ A.Type, _ componentB:​ B.Type, _ componentC:​ C.Type, excludesAll excludedComponents:​ Component.Type) -> Family3<A, B, C> where A:​ Component, B:​ Component, C:​ Component
 ```
 
-### `family(requiresAll:_:_:_:excludesAll:)`
+### `family(requiresAll:​_:​_:​_:​excludesAll:​)`
 
 ``` swift
-public func family<A, B, C, D>(requiresAll componentA: A.Type, _ componentB: B.Type, _ componentC: C.Type, _ componentD: D.Type, excludesAll excludedComponents: Component.Type) -> Family4<A, B, C, D> where A: Component, B: Component, C: Component, D: Component
+public func family<A, B, C, D>(requiresAll componentA:​ A.Type, _ componentB:​ B.Type, _ componentC:​ C.Type, _ componentD:​ D.Type, excludesAll excludedComponents:​ Component.Type) -> Family4<A, B, C, D> where A:​ Component, B:​ Component, C:​ Component, D:​ Component
 ```
 
-### `family(requiresAll:_:_:_:_:excludesAll:)`
+### `family(requiresAll:​_:​_:​_:​_:​excludesAll:​)`
 
 ``` swift
-public func family<A, B, C, D, E>(requiresAll componentA: A.Type, _ componentB: B.Type, _ componentC: C.Type, _ componentD: D.Type, _ componentE: E.Type, excludesAll excludedComponents: Component.Type) -> Family5<A, B, C, D, E> where A: Component, B: Component, C: Component, D: Component, E: Component
+public func family<A, B, C, D, E>(requiresAll componentA:​ A.Type, _ componentB:​ B.Type, _ componentC:​ C.Type, _ componentD:​ D.Type, _ componentE:​ E.Type, excludesAll excludedComponents:​ Component.Type) -> Family5<A, B, C, D, E> where A:​ Component, B:​ Component, C:​ Component, D:​ Component, E:​ Component
 ```
 
-### `has(componentId:entityId:)`
+### `has(componentId:​entityId:​)`
 
 ``` swift
-public final func has(componentId: ComponentIdentifier, entityId: EntityIdentifier) -> Bool
+public final func has(componentId:​ ComponentIdentifier, entityId:​ EntityIdentifier) -> Bool
 ```
 
-### `count(components:)`
+### `count(components:​)`
 
 ``` swift
-public final func count(components entityId: EntityIdentifier) -> Int
+public final func count(components entityId:​ EntityIdentifier) -> Int
 ```
 
-### `assign(component:to:)`
+### `assign(component:​to:​)`
 
 ``` swift
-public final func assign(component: Component, to entity: Entity)
+public final func assign(component:​ Component, to entity:​ Entity)
 ```
 
-### `assign(component:to:)`
+### `assign(component:​to:​)`
 
 ``` swift
-public final func assign<C>(component: C, to entity: Entity) where C: Component
+public final func assign<C>(component:​ C, to entity:​ Entity) where C:​ Component
 ```
 
-### `get(component:for:)`
+### `get(component:​for:​)`
 
 ``` swift
-@inlinable public final func get(component componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component?
+@inlinable public final func get(component componentId:​ ComponentIdentifier, for entityId:​ EntityIdentifier) -> Component?
 ```
 
-### `get(unsafeComponent:for:)`
+### `get(unsafeComponent:​for:​)`
 
 ``` swift
-@inlinable public final func get(unsafeComponent componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component
+@inlinable public final func get(unsafeComponent componentId:​ ComponentIdentifier, for entityId:​ EntityIdentifier) -> Component
 ```
 
-### `get(for:)`
+### `get(for:​)`
 
 ``` swift
-@inlinable public final func get<C>(for entityId: EntityIdentifier) -> C? where C: Component
+@inlinable public final func get<C>(for entityId:​ EntityIdentifier) -> C? where C:​ Component
 ```
 
-### `get(unsafeComponentFor:)`
+### `get(unsafeComponentFor:​)`
 
 ``` swift
-@inlinable public final func get<C>(unsafeComponentFor entityId: EntityIdentifier) -> C where C: Component
+@inlinable public final func get<C>(unsafeComponentFor entityId:​ EntityIdentifier) -> C where C:​ Component
 ```
 
-### `get(components:)`
+### `get(components:​)`
 
 ``` swift
-@inlinable public final func get(components entityId: EntityIdentifier) -> Set<ComponentIdentifier>?
+@inlinable public final func get(components entityId:​ EntityIdentifier) -> Set<ComponentIdentifier>?
 ```
 
-### `remove(component:from:)`
+### `remove(component:​from:​)`
 
 ``` swift
-@discardableResult public final func remove(component componentId: ComponentIdentifier, from entityId: EntityIdentifier) -> Bool
+@discardableResult public final func remove(component componentId:​ ComponentIdentifier, from entityId:​ EntityIdentifier) -> Bool
 ```
 
-### `removeAll(components:)`
+### `removeAll(components:​)`
 
 ``` swift
-@discardableResult public final func removeAll(components entityId: EntityIdentifier) -> Bool
+@discardableResult public final func removeAll(components entityId:​ EntityIdentifier) -> Bool
 ```
 
-### `get(componentId:entityId:)`
+### `get(componentId:​entityId:​)`
 
 ``` swift
-@inlinable public final func get<C>(componentId: ComponentIdentifier, entityId: EntityIdentifier) -> C? where C: Component
+@inlinable public final func get<C>(componentId:​ ComponentIdentifier, entityId:​ EntityIdentifier) -> C? where C:​ Component
 ```
+
+### `createEntity(using:​)`
+
+Create an entity assigning one component.
+
+``` swift
+@discardableResult public func createEntity(using builder:​ () -> Component) -> Entity
+```
+
+Usage:​
+
+``` 
+let newEntity = nexus.createEntity {
+   Position(x:​ 1, y:​ 2)
+}
+```
+
+#### Parameters
+
+  - builder:​ - builder:​ The component builder.
+
+#### Returns
+
+The newly created entity with the provided component assigned.
+
+### `createEntity(using:​)`
+
+Create an entity assigning multiple components.
+
+``` swift
+@discardableResult public func createEntity(using builder:​ () -> [Component]) -> Entity
+```
+
+Usage:​
+
+``` 
+let newEntity = nexus.createEntity {
+   Position(x:​ 1, y:​ 2)
+   Name(name:​ "Some name")
+}
+```
+
+#### Parameters
+
+  - builder:​ - builder:​ The component builder.
+
+#### Returns
+
+The newly created entity with the provided components assigned.
+
+### `createEntities(count:​using:​)`
+
+Create multiple entities assigning one component each.
+
+``` swift
+@discardableResult public func createEntities(count:​ Int, using builder:​ (ComponentsBuilder.Context) -> Component) -> [Entity]
+```
+
+Usage:​
+
+``` 
+let newEntities = nexus.createEntities(count:​ 100) { ctx in
+   Velocity(a:​ Float(ctx.index))
+}
+```
+
+#### Parameters
+
+  - count:​ - count:​ The count of entities to create.
+  - builder:​ - builder:​ The component builder providing context.
+
+#### Returns
+
+The newly created entities with the provided component assigned.
+
+### `createEntities(count:​using:​)`
+
+Create multiple entities assigning multiple components each.
+
+``` swift
+@discardableResult public func createEntities(count:​ Int, using builder:​ (ComponentsBuilder.Context) -> [Component]) -> [Entity]
+```
+
+Usage:​
+
+``` 
+let newEntities = nexus.createEntities(count:​ 100) { ctx in
+   Position(x:​ ctx.index, y:​ ctx.index)
+   Name(name:​ "\(ctx.index)")
+}
+```
+
+#### Parameters
+
+  - count:​ - count:​ The count of entities to create.
+  - builder:​ - builder:​ The component builder providing context.
+
+#### Returns
+
+The newly created entities with the provided components assigned.
 
 ### `createEntity()`
 
@@ -166,106 +266,112 @@ public final func assign<C>(component: C, to entity: Entity) where C: Component
 @discardableResult public func createEntity() -> Entity
 ```
 
-### `createEntity(with:)`
+### `createEntity(with:​)`
 
 ``` swift
-@discardableResult public func createEntity(with components: Component) -> Entity
+@discardableResult public func createEntity(with components:​ Component) -> Entity
 ```
 
-### `exists(entity:)`
+### `createEntity(with:​)`
 
 ``` swift
-public func exists(entity entityId: EntityIdentifier) -> Bool
+@discardableResult public func createEntity<C>(with components:​ C) -> Entity where C:​ Collection, C.Element == Component
 ```
 
-### `get(entity:)`
+### `exists(entity:​)`
 
 ``` swift
-public func get(entity entityId: EntityIdentifier) -> Entity?
+public func exists(entity entityId:​ EntityIdentifier) -> Bool
 ```
 
-### `get(unsafeEntity:)`
+### `get(entity:​)`
 
 ``` swift
-public func get(unsafeEntity entityId: EntityIdentifier) -> Entity
+public func get(entity entityId:​ EntityIdentifier) -> Entity?
 ```
 
-### `destroy(entity:)`
+### `get(unsafeEntity:​)`
 
 ``` swift
-@discardableResult public func destroy(entity: Entity) -> Bool
+public func get(unsafeEntity entityId:​ EntityIdentifier) -> Entity
 ```
 
-### `destroy(entityId:)`
+### `destroy(entity:​)`
 
 ``` swift
-@discardableResult public func destroy(entityId: EntityIdentifier) -> Bool
+@discardableResult public func destroy(entity:​ Entity) -> Bool
 ```
 
-### `canBecomeMember(_:in:)`
+### `destroy(entityId:​)`
 
 ``` swift
-public func canBecomeMember(_ entity: Entity, in traits: FamilyTraitSet) -> Bool
+@discardableResult public func destroy(entityId:​ EntityIdentifier) -> Bool
 ```
 
-### `members(withFamilyTraits:)`
+### `canBecomeMember(_:​in:​)`
 
 ``` swift
-public func members(withFamilyTraits traits: FamilyTraitSet) -> UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Id>
+public func canBecomeMember(_ entity:​ Entity, in traits:​ FamilyTraitSet) -> Bool
 ```
 
-### `isMember(_:in:)`
+### `members(withFamilyTraits:​)`
 
 ``` swift
-public func isMember(_ entity: Entity, in family: FamilyTraitSet) -> Bool
+public func members(withFamilyTraits traits:​ FamilyTraitSet) -> UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Idx>
 ```
 
-### `isMember(_:in:)`
+### `isMember(_:​in:​)`
 
 ``` swift
-public func isMember(_ entityId: EntityIdentifier, in family: FamilyTraitSet) -> Bool
+public func isMember(_ entity:​ Entity, in family:​ FamilyTraitSet) -> Bool
 ```
 
-### `isMember(entity:inFamilyWithTraits:)`
+### `isMember(_:​in:​)`
 
 ``` swift
-public func isMember(entity entityId: EntityIdentifier, inFamilyWithTraits traits: FamilyTraitSet) -> Bool
+public func isMember(_ entityId:​ EntityIdentifier, in family:​ FamilyTraitSet) -> Bool
 ```
 
-### `addChild(_:to:)`
+### `isMember(entity:​inFamilyWithTraits:​)`
 
 ``` swift
-public final func addChild(_ child: Entity, to parent: Entity) -> Bool
+public func isMember(entity entityId:​ EntityIdentifier, inFamilyWithTraits traits:​ FamilyTraitSet) -> Bool
 ```
 
-### `removeChild(_:from:)`
+### `addChild(_:​to:​)`
 
 ``` swift
-public final func removeChild(_ child: Entity, from parent: Entity) -> Bool
+@available(*, deprecated, message:​ "This will be removed in the next minor update.") public final func addChild(_ child:​ Entity, to parent:​ Entity) -> Bool
 ```
 
-### `removeChild(_:from:)`
+### `removeChild(_:​from:​)`
 
 ``` swift
-@discardableResult public final func removeChild(_ child: EntityIdentifier, from parent: EntityIdentifier) -> Bool
+@available(*, deprecated, message:​ "This will be removed in the next minor update.") public final func removeChild(_ child:​ Entity, from parent:​ Entity) -> Bool
 ```
 
-### `removeAllChildren(from:)`
+### `removeChild(_:​from:​)`
 
 ``` swift
-public final func removeAllChildren(from parent: Entity)
+@available(*, deprecated, message:​ "This will be removed in the next minor update.") @discardableResult public final func removeChild(_ child:​ EntityIdentifier, from parent:​ EntityIdentifier) -> Bool
 ```
 
-### `removeAllChildren(from:)`
+### `removeAllChildren(from:​)`
 
 ``` swift
-public final func removeAllChildren(from parentId: EntityIdentifier)
+@available(*, deprecated, message:​ "This will be removed in the next minor update.") public final func removeAllChildren(from parent:​ Entity)
 ```
 
-### `numChildren(for:)`
+### `removeAllChildren(from:​)`
 
 ``` swift
-public final func numChildren(for entity: Entity) -> Int
+@available(*, deprecated, message:​ "This will be removed in the next minor update.") public final func removeAllChildren(from parentId:​ EntityIdentifier)
+```
+
+### `numChildren(for:​)`
+
+``` swift
+@available(*, deprecated, message:​ "This will be removed in the next minor update.") public final func numChildren(for entity:​ Entity) -> Int
 ```
 
 ### `clear()`
@@ -274,8 +380,8 @@ public final func numChildren(for entity: Entity) -> Int
 public final func clear()
 ```
 
-### `single(_:)`
+### `single(_:​)`
 
 ``` swift
-public func single<S>(_ component: S.Type) -> Single<S> where S: SingleComponent
+public func single<S>(_ component:​ S.Type) -> Single<S> where S:​ SingleComponent
 ```

@@ -1,7 +1,7 @@
 # EntityCreated
 
 ``` swift
-public struct EntityCreated: NexusEvent
+public struct EntityCreated:​ NexusEvent
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct EntityCreated: NexusEvent
 ### `entityId`
 
 ``` swift
-let entityId: EntityIdentifier
+let entityId:​ EntityIdentifier
 ```

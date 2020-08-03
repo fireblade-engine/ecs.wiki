@@ -1,7 +1,7 @@
 # Family.EntityIterator
 
 ``` swift
-public struct EntityIterator: IteratorProtocol
+public struct EntityIterator:​ IteratorProtocol
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct EntityIterator: IteratorProtocol
 
 ## Initializers
 
-### `init(family:)`
+### `init(family:​)`
 
 ``` swift
-public init(family: Family<R>)
+public init(family:​ Family<R>)
 ```
 
 ## Methods

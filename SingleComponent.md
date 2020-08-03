@@ -1,7 +1,7 @@
 # SingleComponent
 
 ``` swift
-public protocol SingleComponent: Component
+public protocol SingleComponent:​ Component
 ```
 
 ## Inheritance

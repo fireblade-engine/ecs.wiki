@@ -1,7 +1,7 @@
 # Family
 
 ``` swift
-public struct Family<R> where R: FamilyRequirementsManaging
+public struct Family<R> where R:​ FamilyRequirementsManaging
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct Family<R> where R: FamilyRequirementsManaging
 
 ## Initializers
 
-### `init(nexus:requiresAll:excludesAll:)`
+### `init(nexus:​requiresAll:​excludesAll:​)`
 
 ``` swift
-public init(nexus: Nexus, requiresAll: @autoclosure () -> R.ComponentTypes, excludesAll: [Component.Type])
+public init(nexus:​ Nexus, requiresAll:​ @autoclosure () -> R.ComponentTypes, excludesAll:​ [Component.Type])
 ```
 
 ## Properties
@@ -21,57 +21,57 @@ public init(nexus: Nexus, requiresAll: @autoclosure () -> R.ComponentTypes, excl
 ### `traits`
 
 ``` swift
-let traits: FamilyTraitSet
+let traits:​ FamilyTraitSet
 ```
 
 ### `memberIds`
 
 ``` swift
-var memberIds: UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Id>
+var memberIds:​ UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Idx>
 ```
 
 ### `count`
 
 ``` swift
-var count: Int
+var count:​ Int
 ```
 
 ### `isEmpty`
 
 ``` swift
-var isEmpty: Bool
+var isEmpty:​ Bool
 ```
 
 ### `entities`
 
 ``` swift
-var entities: EntityIterator
+var entities:​ EntityIterator
 ```
 
 ### `entityAndComponents`
 
 ``` swift
-var entityAndComponents: EntityComponentIterator
+var entityAndComponents:​ EntityComponentIterator
 ```
 
 ## Methods
 
-### `canBecomeMember(_:)`
+### `canBecomeMember(_:​)`
 
 ``` swift
-@inlinable public func canBecomeMember(_ entity: Entity) -> Bool
+@inlinable public func canBecomeMember(_ entity:​ Entity) -> Bool
 ```
 
-### `isMember(_:)`
+### `isMember(_:​)`
 
 ``` swift
-@inlinable public func isMember(_ entity: Entity) -> Bool
+@inlinable public func isMember(_ entity:​ Entity) -> Bool
 ```
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Family<R>, rhs: Family<R>) -> Bool
+public static func ==(lhs:​ Family<R>, rhs:​ Family<R>) -> Bool
 ```
 
 ### `makeIterator()`
@@ -80,18 +80,18 @@ public static func ==(lhs: Family<R>, rhs: Family<R>) -> Bool
 __consuming public func makeIterator() -> ComponentsIterator
 ```
 
-### `descendRelatives(from:)`
+### `descendRelatives(from:​)`
 
 ``` swift
-@inlinable public func descendRelatives(from root: Entity) -> RelativesIterator
+@inlinable public func descendRelatives(from root:​ Entity) -> RelativesIterator
 ```
 
-### `createMember(with:)`
+### `createMember(with:​)`
 
 Create a new entity with components required by this family.
 
 ``` swift
-@discardableResult public func createMember(with components: R.Components) -> Entity
+@discardableResult public func createMember(with components:​ R.Components) -> Entity
 ```
 
 Since the created entity will meet the requirements of this family it
@@ -99,7 +99,7 @@ will automatically become member of this family.
 
 #### Parameters
 
-  - components: - components: The components required by this family.
+  - components:​ - components:​ The components required by this family.
 
 #### Returns
 

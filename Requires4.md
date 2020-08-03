@@ -1,7 +1,7 @@
 # Requires4
 
 ``` swift
-public struct Requires4<A, B, C, D>: FamilyRequirementsManaging where A: Component, B: Component, C: Component, D: Component
+public struct Requires4<A, B, C, D>:​ FamilyRequirementsManaging where A:​ Component, B:​ Component, C:​ Component, D:​ Component
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct Requires4<A, B, C, D>: FamilyRequirementsManaging where A: Compone
 
 ## Initializers
 
-### `init(_:)`
+### `init(_:​)`
 
 ``` swift
-public init(_ types: (A.Type, B.Type, C.Type, D.Type))
+public init(_ types:​ (A.Type, B.Type, C.Type, D.Type))
 ```
 
 ## Properties
@@ -21,31 +21,31 @@ public init(_ types: (A.Type, B.Type, C.Type, D.Type))
 ### `componentTypes`
 
 ``` swift
-let componentTypes: [Component.Type]
+let componentTypes:​ [Component.Type]
 ```
 
 ## Methods
 
-### `components(nexus:entityId:)`
+### `components(nexus:​entityId:​)`
 
 ``` swift
-public static func components(nexus: Nexus, entityId: EntityIdentifier) -> (A, B, C, D)
+public static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (A, B, C, D)
 ```
 
-### `entityAndComponents(nexus:entityId:)`
+### `entityAndComponents(nexus:​entityId:​)`
 
 ``` swift
-public static func entityAndComponents(nexus: Nexus, entityId: EntityIdentifier) -> (Entity, A, B, C, D)
+public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Entity, A, B, C, D)
 ```
 
-### `relativesDescending(nexus:parentId:childId:)`
+### `relativesDescending(nexus:​parentId:​childId:​)`
 
 ``` swift
-public static func relativesDescending(nexus: Nexus, parentId: EntityIdentifier, childId: EntityIdentifier) -> (parent: (A, B, C, D), child: (A, B, C, D))
+public static func relativesDescending(nexus:​ Nexus, parentId:​ EntityIdentifier, childId:​ EntityIdentifier) -> (parent:​ (A, B, C, D), child:​ (A, B, C, D))
 ```
 
-### `createMember(nexus:components:)`
+### `createMember(nexus:​components:​)`
 
 ``` swift
-public static func createMember(nexus: Nexus, components: (A, B, C, D)) -> Entity
+public static func createMember(nexus:​ Nexus, components:​ (A, B, C, D)) -> Entity
 ```

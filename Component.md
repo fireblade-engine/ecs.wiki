@@ -3,7 +3,7 @@
 **Component**
 
 ``` swift
-public protocol Component: AnyObject
+public protocol Component:​ AnyObject
 ```
 
 A component represents the raw data for one aspect of an entity.
@@ -19,7 +19,7 @@ A component represents the raw data for one aspect of an entity.
 Unique, immutable identifier of this component type.
 
 ``` swift
-var identifier: ComponentIdentifier
+var identifier:​ ComponentIdentifier
 ```
 
 ## identifier
@@ -27,5 +27,5 @@ var identifier: ComponentIdentifier
 Unique, immutable identifier of this component type.
 
 ``` swift
-var identifier: ComponentIdentifier
+var identifier:​ ComponentIdentifier
 ```

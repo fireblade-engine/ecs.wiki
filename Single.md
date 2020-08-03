@@ -1,7 +1,7 @@
 # Single
 
 ``` swift
-public struct Single<A> where A: SingleComponent
+public struct Single<A> where A:​ SingleComponent
 ```
 
 ## Inheritance
@@ -13,25 +13,25 @@ public struct Single<A> where A: SingleComponent
 ### `nexus`
 
 ``` swift
-let nexus: Nexus
+let nexus:​ Nexus
 ```
 
 ### `traits`
 
 ``` swift
-let traits: FamilyTraitSet
+let traits:​ FamilyTraitSet
 ```
 
 ### `entityId`
 
 ``` swift
-let entityId: EntityIdentifier
+let entityId:​ EntityIdentifier
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Single<A>, rhs: Single<A>) -> Bool
+public static func ==(lhs:​ Single<A>, rhs:​ Single<A>) -> Bool
 ```

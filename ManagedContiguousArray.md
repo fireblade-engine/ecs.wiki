@@ -18,10 +18,10 @@ public typealias Index = Int
 
 ## Initializers
 
-### `init(minCount:)`
+### `init(minCount:​)`
 
 ``` swift
-public init(minCount: Int = 4096)
+public init(minCount:​ Int = 4096)
 ```
 
 ## Properties
@@ -29,43 +29,43 @@ public init(minCount: Int = 4096)
 ### `count`
 
 ``` swift
-var count: Int
+var count:​ Int
 ```
 
 ## Methods
 
-### `insert(_:at:)`
+### `insert(_:​at:​)`
 
 ``` swift
-@discardableResult @inlinable public mutating func insert(_ element: Element, at index: Int) -> Bool
+@discardableResult @inlinable public mutating func insert(_ element:​ Element, at index:​ Int) -> Bool
 ```
 
-### `contains(_:)`
+### `contains(_:​)`
 
 ``` swift
-@inlinable public func contains(_ index: Index) -> Bool
+@inlinable public func contains(_ index:​ Index) -> Bool
 ```
 
-### `get(at:)`
+### `get(at:​)`
 
 ``` swift
-@inline(__always) public func get(at index: Index) -> Element?
+@inline(__always) public func get(at index:​ Index) -> Element?
 ```
 
-### `get(unsafeAt:)`
+### `get(unsafeAt:​)`
 
 ``` swift
-@inline(__always) public func get(unsafeAt index: Index) -> Element
+@inline(__always) public func get(unsafeAt index:​ Index) -> Element
 ```
 
-### `remove(at:)`
+### `remove(at:​)`
 
 ``` swift
-@discardableResult @inlinable public mutating func remove(at index: Index) -> Bool
+@discardableResult @inlinable public mutating func remove(at index:​ Index) -> Bool
 ```
 
-### `clear(keepingCapacity:)`
+### `clear(keepingCapacity:​)`
 
 ``` swift
-@inlinable public mutating func clear(keepingCapacity: Bool = false)
+@inlinable public mutating func clear(keepingCapacity:​ Bool = false)
 ```

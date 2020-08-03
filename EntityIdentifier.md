@@ -6,8 +6,8 @@ public struct EntityIdentifier
 
 ## Nested Type Aliases
 
-### `Id`
+### `Idx`
 
 ``` swift
-public typealias Id = Int
+public typealias Idx = Int
 ```

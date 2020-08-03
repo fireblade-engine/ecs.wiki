@@ -1,7 +1,7 @@
 # FamilyDecoding
 
 ``` swift
-public protocol FamilyDecoding: FamilyRequirementsManaging
+public protocol FamilyDecoding:​ FamilyRequirementsManaging
 ```
 
 ## Inheritance
@@ -10,14 +10,14 @@ public protocol FamilyDecoding: FamilyRequirementsManaging
 
 ## Requirements
 
-## decode(componentsIn:using:)
+## decode(componentsIn:​using:​)
 
 ``` swift
-static func decode(componentsIn unkeyedContainer: inout UnkeyedDecodingContainer, using strategy: CodingStrategy) throws -> [Components]
+static func decode(componentsIn unkeyedContainer:​ inout UnkeyedDecodingContainer, using strategy:​ CodingStrategy) throws -> [Components]
 ```
 
-## decode(componentsIn:using:)
+## decode(componentsIn:​using:​)
 
 ``` swift
-static func decode(componentsIn container: KeyedDecodingContainer<DynamicCodingKey>, using strategy: CodingStrategy) throws -> Components
+static func decode(componentsIn container:​ KeyedDecodingContainer<DynamicCodingKey>, using strategy:​ CodingStrategy) throws -> Components
 ```

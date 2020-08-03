@@ -1,8 +1,8 @@
 # Types
 
-  - [ComponentIdentifier](./ComponentIdentifier):
+  - [ComponentIdentifier](./ComponentIdentifier):​
     Identifies a component by it's meta type
-  - [Entity](./Entity):
+  - [Entity](./Entity):​
     **Entity**
   - [Entity.ComponentsIterator](./Entity_ComponentsIterator)
   - [EntityIdentifier](./EntityIdentifier)
@@ -18,9 +18,11 @@
   - [Requires5](./Requires5)
   - [DynamicCodingKey](./DynamicCodingKey)
   - [FamilyTraitSet](./FamilyTraitSet)
-  - [StringHashing](./StringHashing):
-    <https://stackoverflow.com/a/52440609>
+  - [StringHashing](./StringHashing):​
+    <https:​//stackoverflow.com/a/52440609>
   - [ManagedContiguousArray](./ManagedContiguousArray)
+  - [ComponentsBuilderPreview](./ComponentsBuilderPreview)
+  - [ComponentsBuilder.Context](./ComponentsBuilder_Context)
   - [Nexus](./Nexus)
   - [DefaultCodingStrategy](./DefaultCodingStrategy)
   - [EntityCreated](./EntityCreated)
@@ -32,14 +34,13 @@
   - [ChildAdded](./ChildAdded)
   - [ChildRemoved](./ChildRemoved)
   - [Single](./Single)
-  - [UnorderedSparseSet](./UnorderedSparseSet):
+  - [UnorderedSparseSet](./UnorderedSparseSet):​
     An (unordered) sparse set.
-  - [UnorderedSparseSet.Entry](./UnorderedSparseSet_Entry)
   - [UnorderedSparseSet.ElementIterator](./UnorderedSparseSet_ElementIterator)
 
 # Protocols
 
-  - [Component](./Component):
+  - [Component](./Component):​
     **Component**
   - [TopLevelEncoder](./TopLevelEncoder)
   - [TopLevelDecoder](./TopLevelDecoder)
@@ -58,19 +59,20 @@
   - [Family3](./Family3)
   - [Family4](./Family4)
   - [Family5](./Family5)
-  - [EntityComponentHash](./EntityComponentHash):
+  - [EntityComponentHash](./EntityComponentHash):​
     entity id ^ component identifier hash
-  - [ComponentTypeHash](./ComponentTypeHash):
+  - [ComponentTypeHash](./ComponentTypeHash):​
     component object identifier hash value
+  - [ComponentsBuilder](./ComponentsBuilder)
 
 # Global Functions
 
-  - [hash(combine:\_:)](./hash\(combine:_:\)):
-    Calculates the combined hash of two values. This implementation is based on boost::hash\_combine.
+  - [hash(combine:​\_:​)](./hash\(combine:​_:​\)):​
+    Calculates the combined hash of two values. This implementation is based on boost:​:​hash\_combine.
     Will always produce the same result for the same combination of seed and value during the single run of a program.
-  - [hash(combine:)](./hash\(combine:\)):
-    Calculates the combined hash value of the elements. This implementation is based on boost::hash\_range.
+  - [hash(combine:​)](./hash\(combine:​\)):​
+    Calculates the combined hash value of the elements. This implementation is based on boost:​:​hash\_range.
     Is sensitive to the order of the elements.
-  - [hash(combine:)](./hash\(combine:\)):
-    Calculates the combined hash value of the elements. This implementation is based on boost::hash\_range.
+  - [hash(combine:​)](./hash\(combine:​\)):​
+    Calculates the combined hash value of the elements. This implementation is based on boost:​:​hash\_range.
     Is sensitive to the order of the elements.
