@@ -10,10 +10,10 @@ public protocol FamilyEncoding:​ FamilyRequirementsManaging
 
 ## Requirements
 
-## encode(components:​into:​using:​)
+## encode(componentsArray:​into:​using:​)
 
 ``` swift
-static func encode(components:​ [Components], into container:​ inout UnkeyedEncodingContainer, using strategy:​ CodingStrategy) throws
+static func encode(componentsArray:​ [Components], into container:​ inout UnkeyedEncodingContainer, using strategy:​ CodingStrategy) throws
 ```
 
 ## encode(components:​into:​using:​)
