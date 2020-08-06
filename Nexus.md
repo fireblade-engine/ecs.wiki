@@ -38,11 +38,27 @@ var numEntities:​ Int
 var numFamilies:​ Int
 ```
 
+### `entityIdGenerator`
+
+The entity identifier generator responsible for providing unique ids for entities during runtime.
+
+``` swift
+var entityIdGenerator:​ EntityIdentifierGenerator
+```
+
+Provide a custom implementation prior to entity creation.
+Defaults to `DefaultEntityIdGenerator`.
+
 ### `codingStrategy`
+
+The coding strategy used to encode/decode entities from/into families.
 
 ``` swift
 var codingStrategy:​ CodingStrategy
 ```
+
+Provide a custom implementation prior to encoding/decoding.
+Defaults to `DefaultCodingStrategy`.
 
 ### `delegate`
 

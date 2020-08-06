@@ -9,6 +9,7 @@
   - [ComponentsBuilder.Context](./ComponentsBuilder.Context)
   - [ComponentsBuilderPreview](./ComponentsBuilderPreview)
   - [DefaultCodingStrategy](./DefaultCodingStrategy)
+  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator)
   - [DynamicCodingKey](./DynamicCodingKey)
   - [Entity](./Entity)
   - [Entity.ComponentsIterator](./Entity.ComponentsIterator)
@@ -44,6 +45,7 @@
 
   - [CodingStrategy](./CodingStrategy)
   - [Component](./Component)
+  - [EntityIdentifierGenerator](./EntityIdentifierGenerator)
   - [FamilyDecoding](./FamilyDecoding)
   - [FamilyEncoding](./FamilyEncoding)
   - [FamilyRequirementsManaging](./FamilyRequirementsManaging)

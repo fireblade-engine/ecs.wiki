@@ -11,3 +11,19 @@ public struct EntityIdentifier
 ``` swift
 public typealias Idx = Int
 ```
+
+## Initializers
+
+### `init(_:​)`
+
+``` swift
+@inlinable public init(_ uint32:​ UInt32)
+```
+
+## Properties
+
+### `invalid`
+
+``` swift
+let invalid
+```

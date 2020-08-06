@@ -7,6 +7,8 @@
     **Entity**
   - [Entity.ComponentsIterator](./Entity_ComponentsIterator)
   - [EntityIdentifier](./EntityIdentifier)
+  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):​
+    A default entity identifier generator implementation.
   - [Family](./Family)
   - [Family.ComponentsIterator](./Family_ComponentsIterator)
   - [Family.EntityIterator](./Family_EntityIterator)
@@ -45,6 +47,11 @@
   - [CodingStrategy](./CodingStrategy)
   - [Component](./Component):​
     **Component**
+  - [EntityIdentifierGenerator](./EntityIdentifierGenerator):​
+    An entity identifier generator provides new entity
+    identifiers on entity creation.
+    It also allows entity ids to be marked for re-use.
+    Entity identifiers must be unique.
   - [TopLevelEncoder](./TopLevelEncoder)
   - [TopLevelDecoder](./TopLevelDecoder)
   - [FamilyDecoding](./FamilyDecoding)
