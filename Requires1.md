@@ -43,9 +43,3 @@ public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdent
 ``` swift
 public static func createMember(nexus:​ Nexus, components:​ (Comp1)) -> Entity
 ```
-
-### `relativesDescending(nexus:​parentId:​childId:​)`
-
-``` swift
-public static func relativesDescending(nexus:​ Nexus, parentId:​ EntityIdentifier, childId:​ EntityIdentifier) -> (parent:​ (Comp1), child:​ (Comp1))
-```
