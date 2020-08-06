@@ -1,19 +1,19 @@
 # Requires3
 
 ``` swift
-public struct Requires3<A, B, C>:​ FamilyRequirementsManaging where A:​ Component, B:​ Component, C:​ Component
+public struct Requires3<Comp1, Comp2, Comp3>:​ FamilyRequirementsManaging where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component
 ```
 
 ## Inheritance
 
-[`FamilyRequirementsManaging`](./FamilyRequirementsManaging), [`FamilyEncoding`](./FamilyEncoding), [`FamilyDecoding`](./FamilyDecoding)
+[`FamilyDecoding`](./FamilyDecoding), [`FamilyEncoding`](./FamilyEncoding), [`FamilyRequirementsManaging`](./FamilyRequirementsManaging)
 
 ## Initializers
 
 ### `init(_:​)`
 
 ``` swift
-public init(_ types:​ (A.Type, B.Type, C.Type))
+public init(_ components:​ (Comp1.Type, Comp2.Type, Comp3.Type))
 ```
 
 ## Properties
@@ -29,23 +29,23 @@ let componentTypes:​ [Component.Type]
 ### `components(nexus:​entityId:​)`
 
 ``` swift
-public static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (A, B, C)
+public static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Comp1, Comp2, Comp3)
 ```
 
 ### `entityAndComponents(nexus:​entityId:​)`
 
 ``` swift
-public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Entity, A, B, C)
-```
-
-### `relativesDescending(nexus:​parentId:​childId:​)`
-
-``` swift
-public static func relativesDescending(nexus:​ Nexus, parentId:​ EntityIdentifier, childId:​ EntityIdentifier) -> (parent:​ (A, B, C), child:​ (A, B, C))
+public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Entity, Comp1, Comp2, Comp3)
 ```
 
 ### `createMember(nexus:​components:​)`
 
 ``` swift
-public static func createMember(nexus:​ Nexus, components:​ (A, B, C)) -> Entity
+public static func createMember(nexus:​ Nexus, components:​ (Comp1, Comp2, Comp3)) -> Entity
+```
+
+### `relativesDescending(nexus:​parentId:​childId:​)`
+
+``` swift
+public static func relativesDescending(nexus:​ Nexus, parentId:​ EntityIdentifier, childId:​ EntityIdentifier) -> (parent:​ (Comp1, Comp2, Comp3), child:​ (Comp1, Comp2, Comp3))
 ```

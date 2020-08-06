@@ -19,7 +19,6 @@
   - [Family.ComponentsIterator](./Family.ComponentsIterator)
   - [Family.EntityComponentIterator](./Family.EntityComponentIterator)
   - [Family.EntityIterator](./Family.EntityIterator)
-  - [Family.RelativesIterator](./Family.RelativesIterator)
   - [FamilyMemberAdded](./FamilyMemberAdded)
   - [FamilyMemberRemoved](./FamilyMemberRemoved)
   - [FamilyTraitSet](./FamilyTraitSet)
@@ -30,6 +29,9 @@
   - [Requires3](./Requires3)
   - [Requires4](./Requires4)
   - [Requires5](./Requires5)
+  - [Requires6](./Requires6)
+  - [Requires7](./Requires7)
+  - [Requires8](./Requires8)
   - [Single](./Single)
   - [StringHashing](./StringHashing)
   - [UnorderedSparseSet](./UnorderedSparseSet)
@@ -64,6 +66,9 @@
   - [Family3](./Family3)
   - [Family4](./Family4)
   - [Family5](./Family5)
+  - [Family6](./Family6)
+  - [Family7](./Family7)
+  - [Family8](./Family8)
 
 </details>
 

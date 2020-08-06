@@ -41,14 +41,6 @@ Checks if this entity has any components.
 var hasComponents:​ Bool
 ```
 
-### `numChildren`
-
-Returns the number of children for this entity.
-
-``` swift
-var numChildren:​ Int
-```
-
 ### `description`
 
 ``` swift
@@ -197,38 +189,6 @@ Destroy this entity.
 
 ``` swift
 public func destroy()
-```
-
-### `addChild(_:​)`
-
-Add an entity as child.
-
-``` swift
-@discardableResult @available(*, deprecated, message:​ "This will be removed in the next minor update.") public func addChild(_ entity:​ Entity) -> Bool
-```
-
-#### Parameters
-
-  - entity:​ - entity:​ The child entity.
-
-### `removeChild(_:​)`
-
-Remove entity as child.
-
-``` swift
-@discardableResult @available(*, deprecated, message:​ "This will be removed in the next minor update.") public func removeChild(_ entity:​ Entity) -> Bool
-```
-
-#### Parameters
-
-  - entity:​ - entity:​ The child entity.
-
-### `removeAllChildren()`
-
-Removes all children from this entity.
-
-``` swift
-@available(*, deprecated, message:​ "This will be removed in the next minor update.") public func removeAllChildren()
 ```
 
 ### `makeComponentsIterator()`

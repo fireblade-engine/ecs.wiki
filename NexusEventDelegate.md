@@ -1,12 +1,12 @@
 # NexusEventDelegate
 
 ``` swift
-public protocol NexusEventDelegate:​ class
+public protocol NexusEventDelegate:​ AnyObject
 ```
 
 ## Inheritance
 
-`class`
+`AnyObject`
 
 ## Requirements
 

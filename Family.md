@@ -80,12 +80,6 @@ public static func ==(lhs:​ Family<R>, rhs:​ Family<R>) -> Bool
 __consuming public func makeIterator() -> ComponentsIterator
 ```
 
-### `descendRelatives(from:​)`
-
-``` swift
-@inlinable public func descendRelatives(from root:​ Entity) -> RelativesIterator
-```
-
 ### `createMember(with:​)`
 
 Create a new entity with components required by this family.
