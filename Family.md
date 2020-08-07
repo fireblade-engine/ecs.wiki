@@ -24,19 +24,17 @@ public init(nexus:​ Nexus, requiresAll:​ @autoclosure () -> R.ComponentTypes
 let traits:​ FamilyTraitSet
 ```
 
-### `memberIds`
-
-``` swift
-var memberIds:​ UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Idx>
-```
-
 ### `count`
+
+Returns the number of family member entities.
 
 ``` swift
 var count:​ Int
 ```
 
 ### `isEmpty`
+
+True if this family has no members; false otherwise.
 
 ``` swift
 var isEmpty:​ Bool
@@ -68,6 +66,34 @@ var entityAndComponents:​ EntityComponentIterator
 @inlinable public func isMember(_ entity:​ Entity) -> Bool
 ```
 
+### `destroyMembers()`
+
+Destroy all member entities of this family.
+
+``` swift
+@discardableResult public func destroyMembers() -> Bool
+```
+
+#### Returns
+
+True if entities where destroyed, false otherwise.
+
+### `createMember(using:​)`
+
+Create a member entity with the given components assigned.
+
+``` swift
+@discardableResult public func createMember(using builder:​ () -> R.Components) -> Entity
+```
+
+#### Parameters
+
+  - builder:​ - builder:​ The family member builder.
+
+#### Returns
+
+The newly created member entity.
+
 ### `==(lhs:​rhs:​)`
 
 ``` swift
@@ -77,7 +103,7 @@ public static func ==(lhs:​ Family<R>, rhs:​ Family<R>) -> Bool
 ### `makeIterator()`
 
 ``` swift
-__consuming public func makeIterator() -> ComponentsIterator
+public func makeIterator() -> ComponentsIterator
 ```
 
 ### `createMember(with:​)`
