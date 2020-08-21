@@ -6,7 +6,8 @@
   - [Entity](./Entity):​
     **Entity**
   - [Entity.ComponentsIterator](./Entity_ComponentsIterator)
-  - [EntityIdentifier](./EntityIdentifier)
+  - [EntityIdentifier](./EntityIdentifier):​
+    **EntityIdentifier**
   - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):​
     A default entity identifier generator implementation.
   - [Family](./Family)

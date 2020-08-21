@@ -667,7 +667,7 @@ public func canBecomeMember(_ entity:​ Entity, in traits:​ FamilyTraitSet) -
 ### `members(withFamilyTraits:​)`
 
 ``` swift
-public func members(withFamilyTraits traits:​ FamilyTraitSet) -> UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Idx>
+public func members(withFamilyTraits traits:​ FamilyTraitSet) -> UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Identifier>
 ```
 
 ### `isMember(_:​in:​)`
