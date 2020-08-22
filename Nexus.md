@@ -634,16 +634,10 @@ The newly created entities with the provided components assigned.
 public func exists(entity entityId:​ EntityIdentifier) -> Bool
 ```
 
-### `get(entity:​)`
+### `entity(from:​)`
 
 ``` swift
-public func get(entity entityId:​ EntityIdentifier) -> Entity?
-```
-
-### `get(unsafeEntity:​)`
-
-``` swift
-public func get(unsafeEntity entityId:​ EntityIdentifier) -> Entity
+public func entity(from entityId:​ EntityIdentifier) -> Entity
 ```
 
 ### `destroy(entity:​)`

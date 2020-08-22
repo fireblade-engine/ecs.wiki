@@ -1,13 +1,15 @@
 # EntityIdentifierGenerator
 
-An entity identifier generator provides new entity
-identifiers on entity creation.
-It also allows entity ids to be marked for re-use.
-Entity identifiers must be unique.
+**Entity Identifier Generator**
 
 ``` swift
 public protocol EntityIdentifierGenerator
 ```
+
+An entity identifier generator provides new entity identifiers on entity creation.
+It also allows entity ids to be marked as unused (to be re-usable).
+
+You should strive to keep entity ids tightly packed around `EntityIdentifier.Identifier.min` since it has an influence on the underlying memory layout.
 
 ## Requirements
 
@@ -19,7 +21,7 @@ Provides the next unused entity identifier.
 func nextId() -> EntityIdentifier
 ```
 
-The provided entity identifier is at least unique during runtime.
+The provided entity identifier must be unique during runtime.
 
 ## markUnused(entityId:​)
 

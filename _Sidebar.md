@@ -9,7 +9,6 @@
   - [ComponentsBuilder.Context](./ComponentsBuilder.Context)
   - [ComponentsBuilderPreview](./ComponentsBuilderPreview)
   - [DefaultCodingStrategy](./DefaultCodingStrategy)
-  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator)
   - [DynamicCodingKey](./DynamicCodingKey)
   - [Entity](./Entity)
   - [Entity.ComponentsIterator](./Entity.ComponentsIterator)
@@ -24,6 +23,7 @@
   - [FamilyMemberBuilderPreview](./FamilyMemberBuilderPreview)
   - [FamilyMemberRemoved](./FamilyMemberRemoved)
   - [FamilyTraitSet](./FamilyTraitSet)
+  - [LinearIncrementingEntityIdGenerator](./LinearIncrementingEntityIdGenerator)
   - [ManagedContiguousArray](./ManagedContiguousArray)
   - [Nexus](./Nexus)
   - [Requires1](./Requires1)
@@ -71,6 +71,7 @@
 
   - [ComponentTypeHash](./ComponentTypeHash)
   - [ComponentsBuilder](./ComponentsBuilder)
+  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator)
   - [EntityComponentHash](./EntityComponentHash)
   - [Family1](./Family1)
   - [Family2](./Family2)

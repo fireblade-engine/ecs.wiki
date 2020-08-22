@@ -8,8 +8,8 @@
   - [Entity.ComponentsIterator](./Entity_ComponentsIterator)
   - [EntityIdentifier](./EntityIdentifier):​
     **EntityIdentifier**
-  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):​
-    A default entity identifier generator implementation.
+  - [LinearIncrementingEntityIdGenerator](./LinearIncrementingEntityIdGenerator):​
+    **Linear incrementing entity id generator**
   - [Family](./Family)
   - [Family.ComponentsIterator](./Family_ComponentsIterator)
   - [Family.EntityIterator](./Family_EntityIterator)
@@ -50,10 +50,7 @@
   - [Component](./Component):​
     **Component**
   - [EntityIdentifierGenerator](./EntityIdentifierGenerator):​
-    An entity identifier generator provides new entity
-    identifiers on entity creation.
-    It also allows entity ids to be marked for re-use.
-    Entity identifiers must be unique.
+    **Entity Identifier Generator**
   - [TopLevelEncoder](./TopLevelEncoder)
   - [TopLevelDecoder](./TopLevelDecoder)
   - [FamilyDecoding](./FamilyDecoding)
@@ -73,6 +70,8 @@
 
 # Global Typealiases
 
+  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):​
+    A default entity identifier generator implementation.
   - [FamilyMemberBuilder](./FamilyMemberBuilder)
   - [Family1](./Family1)
   - [Family2](./Family2)
@@ -93,9 +92,6 @@
   - [hash(combine:​\_:​)](./hash\(combine:​_:​\)):​
     Calculates the combined hash of two values. This implementation is based on boost:​:​hash\_combine.
     Will always produce the same result for the same combination of seed and value during the single run of a program.
-  - [hash(combine:​)](./hash\(combine:​\)):​
-    Calculates the combined hash value of the elements. This implementation is based on boost:​:​hash\_range.
-    Is sensitive to the order of the elements.
   - [hash(combine:​)](./hash\(combine:​\)):​
     Calculates the combined hash value of the elements. This implementation is based on boost:​:​hash\_range.
     Is sensitive to the order of the elements.
