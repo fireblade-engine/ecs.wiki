@@ -16,7 +16,7 @@ func encode<T>(_ value:​ T) throws -> Self.Output where T:​ Encodable
 
 ### Parameters
 
-  - value:​ - value:​ The instance to encode.
+  - value:​ The instance to encode.
 
 ## userInfo
 

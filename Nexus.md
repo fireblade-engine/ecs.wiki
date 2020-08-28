@@ -109,8 +109,8 @@ family.forEach { (comp1) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -151,9 +151,9 @@ family.forEach { (comp1, comp2) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -194,10 +194,10 @@ family.forEach { (comp1, comp2, comp3) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ - comp3:​ Component type 3 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - comp3:​ Component type 3 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -238,11 +238,11 @@ family.forEach { (comp1, comp2, comp3, comp4) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ - comp4:​ Component type 4 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - comp3:​ Component type 3 required by members of this family.
+  - comp4:​ Component type 4 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -283,12 +283,12 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ - comp5:​ Component type 5 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - comp3:​ Component type 3 required by members of this family.
+  - comp4:​ Component type 4 required by members of this family.
+  - comp5:​ Component type 5 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -329,13 +329,13 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ - comp5:​ Component type 5 required by members of this family.
-  - comp6:​ - comp6:​ Component type 6 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - comp3:​ Component type 3 required by members of this family.
+  - comp4:​ Component type 4 required by members of this family.
+  - comp5:​ Component type 5 required by members of this family.
+  - comp6:​ Component type 6 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -376,14 +376,14 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6, comp7) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ - comp5:​ Component type 5 required by members of this family.
-  - comp6:​ - comp6:​ Component type 6 required by members of this family.
-  - comp7:​ - comp7:​ Component type 7 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - comp3:​ Component type 3 required by members of this family.
+  - comp4:​ Component type 4 required by members of this family.
+  - comp5:​ Component type 5 required by members of this family.
+  - comp6:​ Component type 6 required by members of this family.
+  - comp7:​ Component type 7 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -424,15 +424,15 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6, comp7, comp8) in
 
 #### Parameters
 
-  - comp1:​ - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ - comp5:​ Component type 5 required by members of this family.
-  - comp6:​ - comp6:​ Component type 6 required by members of this family.
-  - comp7:​ - comp7:​ Component type 7 required by members of this family.
-  - comp8:​ - comp8:​ Component type 8 required by members of this family.
-  - excludedComponents:​ - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1:​ Component type 1 required by members of this family.
+  - comp2:​ Component type 2 required by members of this family.
+  - comp3:​ Component type 3 required by members of this family.
+  - comp4:​ Component type 4 required by members of this family.
+  - comp5:​ Component type 5 required by members of this family.
+  - comp6:​ Component type 6 required by members of this family.
+  - comp7:​ Component type 7 required by members of this family.
+  - comp8:​ Component type 8 required by members of this family.
+  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
@@ -528,7 +528,7 @@ let newEntity = nexus.createEntity {
 
 #### Parameters
 
-  - builder:​ - builder:​ The component builder.
+  - builder:​ The component builder.
 
 #### Returns
 
@@ -553,7 +553,7 @@ let newEntity = nexus.createEntity {
 
 #### Parameters
 
-  - builder:​ - builder:​ The component builder.
+  - builder:​ The component builder.
 
 #### Returns
 
@@ -577,8 +577,8 @@ let newEntities = nexus.createEntities(count:​ 100) { ctx in
 
 #### Parameters
 
-  - count:​ - count:​ The count of entities to create.
-  - builder:​ - builder:​ The component builder providing context.
+  - count:​ The count of entities to create.
+  - builder:​ The component builder providing context.
 
 #### Returns
 
@@ -603,8 +603,8 @@ let newEntities = nexus.createEntities(count:​ 100) { ctx in
 
 #### Parameters
 
-  - count:​ - count:​ The count of entities to create.
-  - builder:​ - builder:​ The component builder providing context.
+  - count:​ The count of entities to create.
+  - builder:​ The component builder providing context.
 
 #### Returns
 

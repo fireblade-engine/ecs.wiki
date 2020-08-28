@@ -64,8 +64,8 @@ Elements at previously set keys will be replaced.
 
 #### Parameters
 
-  - element:​ - element:​ the element
-  - key:​ - key:​ the key
+  - element:​ the element
+  - key:​ the key
 
 #### Returns
 
@@ -81,7 +81,7 @@ Get the element for the given key in O(1).
 
 #### Parameters
 
-  - key:​ - key:​ the key
+  - key:​ the key
 
 #### Returns
 
@@ -103,7 +103,7 @@ Removes the element entry for given key in O(1).
 
 #### Parameters
 
-  - key:​ - key:​ the key
+  - key:​ the key
 
 #### Returns
 

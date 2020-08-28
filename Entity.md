@@ -89,7 +89,7 @@ public func has<C>(_ type:​ C.Type) -> Bool where C:​ Component
 
 #### Parameters
 
-  - type:​ - type:​ the component type.
+  - type:​ the component type.
 
 ### `has(_:​)`
 
@@ -101,7 +101,7 @@ public func has(_ compId:​ ComponentIdentifier) -> Bool
 
 #### Parameters
 
-  - compId:​ - compId:​ the component identifier.
+  - compId:​ the component identifier.
 
 ### `assign(_:​)`
 
@@ -113,7 +113,7 @@ Add one or more components to this entity.
 
 #### Parameters
 
-  - components:​ - components:​ one or more components.
+  - components:​ one or more components.
 
 ### `assign(_:​)`
 
@@ -125,7 +125,7 @@ Add a component to this entity.
 
 #### Parameters
 
-  - component:​ - component:​ a component.
+  - component:​ a component.
 
 ### `assign(_:​)`
 
@@ -137,7 +137,7 @@ Add a typed component to this entity.
 
 #### Parameters
 
-  - component:​ - component:​ the typed component.
+  - component:​ the typed component.
 
 ### `remove(_:​)`
 
@@ -149,7 +149,7 @@ Remove a component from this entity.
 
 #### Parameters
 
-  - component:​ - component:​ the component.
+  - component:​ the component.
 
 ### `remove(_:​)`
 
@@ -161,7 +161,7 @@ Remove a component by type from this entity.
 
 #### Parameters
 
-  - compType:​ - compType:​ the component type.
+  - compType:​ the component type.
 
 ### `remove(_:​)`
 
@@ -173,7 +173,7 @@ Remove a component by id from this entity.
 
 #### Parameters
 
-  - compId:​ - compId:​ the component id.
+  - compId:​ the component id.
 
 ### `removeAll()`
 

@@ -35,4 +35,4 @@ Unused entity identifiers will again be provided with `nextId()`.
 
 ### Parameters
 
-  - entityId:​ - entityId:​ The entity id to be marked as unused.
+  - entityId:​ The entity id to be marked as unused.

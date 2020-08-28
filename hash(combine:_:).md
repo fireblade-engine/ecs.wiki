@@ -9,8 +9,8 @@ public func hash(combine seed:​ Int, _ value:​ Int) -> Int
 
 ## Parameters
 
-  - seed:​ - seed:​ seed hash.
-  - value:​ - value:​ value to be combined with seed hash.
+  - seed:​ seed hash.
+  - value:​ value to be combined with seed hash.
 
 ## Returns
 

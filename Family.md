@@ -88,7 +88,7 @@ Create a member entity with the given components assigned.
 
 #### Parameters
 
-  - builder:​ - builder:​ The family member builder.
+  - builder:​ The family member builder.
 
 #### Returns
 
@@ -119,7 +119,7 @@ will automatically become member of this family.
 
 #### Parameters
 
-  - components:​ - components:​ The components required by this family.
+  - components:​ The components required by this family.
 
 #### Returns
 

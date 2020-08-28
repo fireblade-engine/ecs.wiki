@@ -9,7 +9,7 @@ public func hash<H:​ Sequence>(combine hashValues:​ H) -> Int where H.Elemen
 
 ## Parameters
 
-  - hashValues:​ - hashValues:​ sequence of hash values to combine.
+  - hashValues:​ sequence of hash values to combine.
 
 ## Returns
 
