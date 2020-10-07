@@ -88,7 +88,7 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [hash(combine:​)](./hash\(combine:​\))
-  - [hash(combine:​\_:​)](./hash\(combine:​_:​\))
+  - [hash(combine:)](./hash\(combine:\))
+  - [hash(combine:\_:)](./hash\(combine:_:\))
 
 </details>

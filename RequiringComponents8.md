@@ -1,7 +1,7 @@
 # RequiringComponents8
 
 ``` swift
-public protocol RequiringComponents8:​ FamilyRequirementsManaging
+public protocol RequiringComponents8: FamilyRequirementsManaging
 ```
 
 ## Inheritance

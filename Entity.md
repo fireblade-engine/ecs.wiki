@@ -22,7 +22,7 @@ An entity creates the relationship between all it's assigned components.
 The unique entity identifier.
 
 ``` swift
-var identifier:​ EntityIdentifier
+var identifier: EntityIdentifier
 ```
 
 ### `numComponents`
@@ -30,7 +30,7 @@ var identifier:​ EntityIdentifier
 Returns the number of components for this entity.
 
 ``` swift
-var numComponents:​ Int
+var numComponents: Int
 ```
 
 ### `hasComponents`
@@ -38,19 +38,19 @@ var numComponents:​ Int
 Checks if this entity has any components.
 
 ``` swift
-var hasComponents:​ Bool
+var hasComponents: Bool
 ```
 
 ### `description`
 
 ``` swift
-var description:​ String
+var description: String
 ```
 
 ### `debugDescription`
 
 ``` swift
-var debugDescription:​ String
+var debugDescription: String
 ```
 
 ## Methods
@@ -58,122 +58,122 @@ var debugDescription:​ String
 ### `get()`
 
 ``` swift
-@inlinable public func get<C>() -> C? where C:​ Component
+@inlinable public func get<C>() -> C? where C: Component
 ```
 
-### `get(component:​)`
+### `get(component:)`
 
 ``` swift
-@inlinable public func get<A>(component compType:​ A.Type = A.self) -> A? where A:​ Component
+@inlinable public func get<A>(component compType: A.Type = A.self) -> A? where A: Component
 ```
 
-### `get(components:​_:​)`
+### `get(components:_:)`
 
 ``` swift
-@inlinable public func get<A, B>(components _:​ A.Type, _:​ B.Type) -> (A?, B?) where A:​ Component, B:​ Component
+@inlinable public func get<A, B>(components _: A.Type, _: B.Type) -> (A?, B?) where A: Component, B: Component
 ```
 
-### `get(components:​_:​_:​)`
+### `get(components:_:_:)`
 
 ``` swift
-@inlinable public func get<A, B, C>(components _:​ A.Type, _:​ B.Type, _:​ C.Type) -> (A?, B?, C?) where A:​ Component, B:​ Component, C:​ Component
+@inlinable public func get<A, B, C>(components _: A.Type, _: B.Type, _: C.Type) -> (A?, B?, C?) where A: Component, B: Component, C: Component
 ```
 
-### `has(_:​)`
+### `has(_:)`
 
 Checks if a component with given type is assigned to this entity.
 
 ``` swift
-public func has<C>(_ type:​ C.Type) -> Bool where C:​ Component
+public func has<C>(_ type: C.Type) -> Bool where C: Component
 ```
 
 #### Parameters
 
-  - type:​ the component type.
+  - type: the component type.
 
-### `has(_:​)`
+### `has(_:)`
 
 Checks if a component with a given component identifier is assigned to this entity.
 
 ``` swift
-public func has(_ compId:​ ComponentIdentifier) -> Bool
+public func has(_ compId: ComponentIdentifier) -> Bool
 ```
 
 #### Parameters
 
-  - compId:​ the component identifier.
+  - compId: the component identifier.
 
-### `assign(_:​)`
+### `assign(_:)`
 
 Add one or more components to this entity.
 
 ``` swift
-@discardableResult public func assign(_ components:​ Component) -> Entity
+@discardableResult public func assign(_ components: Component) -> Entity
 ```
 
 #### Parameters
 
-  - components:​ one or more components.
+  - components: one or more components.
 
-### `assign(_:​)`
+### `assign(_:)`
 
 Add a component to this entity.
 
 ``` swift
-@discardableResult public func assign(_ component:​ Component) -> Entity
+@discardableResult public func assign(_ component: Component) -> Entity
 ```
 
 #### Parameters
 
-  - component:​ a component.
+  - component: a component.
 
-### `assign(_:​)`
+### `assign(_:)`
 
 Add a typed component to this entity.
 
 ``` swift
-@discardableResult public func assign<C>(_ component:​ C) -> Entity where C:​ Component
+@discardableResult public func assign<C>(_ component: C) -> Entity where C: Component
 ```
 
 #### Parameters
 
-  - component:​ the typed component.
+  - component: the typed component.
 
-### `remove(_:​)`
+### `remove(_:)`
 
 Remove a component from this entity.
 
 ``` swift
-@discardableResult public func remove<C>(_ component:​ C) -> Entity where C:​ Component
+@discardableResult public func remove<C>(_ component: C) -> Entity where C: Component
 ```
 
 #### Parameters
 
-  - component:​ the component.
+  - component: the component.
 
-### `remove(_:​)`
+### `remove(_:)`
 
 Remove a component by type from this entity.
 
 ``` swift
-@discardableResult public func remove<C>(_ compType:​ C.Type) -> Entity where C:​ Component
+@discardableResult public func remove<C>(_ compType: C.Type) -> Entity where C: Component
 ```
 
 #### Parameters
 
-  - compType:​ the component type.
+  - compType: the component type.
 
-### `remove(_:​)`
+### `remove(_:)`
 
 Remove a component by id from this entity.
 
 ``` swift
-@discardableResult public func remove(_ compId:​ ComponentIdentifier) -> Entity
+@discardableResult public func remove(_ compId: ComponentIdentifier) -> Entity
 ```
 
 #### Parameters
 
-  - compId:​ the component id.
+  - compId: the component id.
 
 ### `removeAll()`
 
@@ -207,8 +207,8 @@ Returns a sequence of all componenents of this entity.
 @inlinable public func allComponents() -> AnySequence<Component>
 ```
 
-### `==(lhs:​rhs:​)`
+### `==(lhs:rhs:)`
 
 ``` swift
-public static func ==(lhs:​ Entity, rhs:​ Entity) -> Bool
+public static func ==(lhs: Entity, rhs: Entity) -> Bool
 ```

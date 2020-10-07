@@ -1,7 +1,7 @@
 # Requires7
 
 ``` swift
-public struct Requires7<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7>:​ FamilyRequirementsManaging where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component, Comp4:​ Component, Comp5:​ Component, Comp6:​ Component, Comp7:​ Component
+public struct Requires7<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7>: FamilyRequirementsManaging where Comp1: Component, Comp2: Component, Comp3: Component, Comp4: Component, Comp5: Component, Comp6: Component, Comp7: Component
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct Requires7<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7>:​ Fam
 
 ## Initializers
 
-### `init(_:​)`
+### `init(_:)`
 
 ``` swift
-public init(_ components:​ (Comp1.Type, Comp2.Type, Comp3.Type, Comp4.Type, Comp5.Type, Comp6.Type, Comp7.Type))
+public init(_ components: (Comp1.Type, Comp2.Type, Comp3.Type, Comp4.Type, Comp5.Type, Comp6.Type, Comp7.Type))
 ```
 
 ## Properties
@@ -21,25 +21,25 @@ public init(_ components:​ (Comp1.Type, Comp2.Type, Comp3.Type, Comp4.Type, Co
 ### `componentTypes`
 
 ``` swift
-let componentTypes:​ [Component.Type]
+let componentTypes: [Component.Type]
 ```
 
 ## Methods
 
-### `components(nexus:​entityId:​)`
+### `components(nexus:entityId:)`
 
 ``` swift
-public static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7)
+public static func components(nexus: Nexus, entityId: EntityIdentifier) -> (Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7)
 ```
 
-### `entityAndComponents(nexus:​entityId:​)`
+### `entityAndComponents(nexus:entityId:)`
 
 ``` swift
-public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Entity, Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7)
+public static func entityAndComponents(nexus: Nexus, entityId: EntityIdentifier) -> (Entity, Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7)
 ```
 
-### `createMember(nexus:​components:​)`
+### `createMember(nexus:components:)`
 
 ``` swift
-public static func createMember(nexus:​ Nexus, components:​ (Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7)) -> Entity
+public static func createMember(nexus: Nexus, components: (Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7)) -> Entity
 ```

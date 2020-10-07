@@ -6,26 +6,26 @@ public protocol FamilyRequirementsManaging
 
 ## Requirements
 
-## componentTypes
+### componentTypes
 
 ``` swift
-var componentTypes:​ [Component.Type]
+var componentTypes: [Component.Type]
 ```
 
-## components(nexus:​entityId:​)
+### components(nexus:​entityId:​)
 
 ``` swift
-static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> Components
+static func components(nexus: Nexus, entityId: EntityIdentifier) -> Components
 ```
 
-## entityAndComponents(nexus:​entityId:​)
+### entityAndComponents(nexus:​entityId:​)
 
 ``` swift
-static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> EntityAndComponents
+static func entityAndComponents(nexus: Nexus, entityId: EntityIdentifier) -> EntityAndComponents
 ```
 
-## createMember(nexus:​components:​)
+### createMember(nexus:​components:​)
 
 ``` swift
-static func createMember(nexus:​ Nexus, components:​ Components) -> Entity
+static func createMember(nexus: Nexus, components: Components) -> Entity
 ```

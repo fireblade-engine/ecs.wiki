@@ -1,7 +1,7 @@
 # ChildAdded
 
 ``` swift
-public struct ChildAdded:​ NexusEvent
+public struct ChildAdded: NexusEvent
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct ChildAdded:​ NexusEvent
 ### `parent`
 
 ``` swift
-let parent:​ EntityIdentifier
+let parent: EntityIdentifier
 ```
 
 ### `child`
 
 ``` swift
-let child:​ EntityIdentifier
+let child: EntityIdentifier
 ```

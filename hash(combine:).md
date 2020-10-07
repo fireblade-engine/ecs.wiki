@@ -1,15 +1,15 @@
-# hash(combine:​)
+# hash(combine:)
 
 Calculates the combined hash value of the elements. This implementation is based on boost:​:​hash\_range.
 Is sensitive to the order of the elements.
 
 ``` swift
-public func hash<H:​ Sequence>(combine hashValues:​ H) -> Int where H.Element:​ Hashable
+public func hash<H: Sequence>(combine hashValues: H) -> Int where H.Element: Hashable
 ```
 
 ## Parameters
 
-  - hashValues:​ sequence of hash values to combine.
+  - hashValues: sequence of hash values to combine.
 
 ## Returns
 

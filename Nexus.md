@@ -21,7 +21,7 @@ public convenience init()
 ### `numComponents`
 
 ``` swift
-var numComponents:​ Int
+var numComponents: Int
 ```
 
 ### `numEntities`
@@ -29,13 +29,13 @@ var numComponents:​ Int
 Number of entities in nexus.
 
 ``` swift
-var numEntities:​ Int
+var numEntities: Int
 ```
 
 ### `numFamilies`
 
 ``` swift
-var numFamilies:​ Int
+var numFamilies: Int
 ```
 
 ### `entityIdGenerator`
@@ -43,7 +43,7 @@ var numFamilies:​ Int
 The entity identifier generator responsible for providing unique ids for entities during runtime.
 
 ``` swift
-var entityIdGenerator:​ EntityIdentifierGenerator
+var entityIdGenerator: EntityIdentifierGenerator
 ```
 
 Provide a custom implementation prior to entity creation.
@@ -54,7 +54,7 @@ Defaults to `DefaultEntityIdGenerator`.
 The coding strategy used to encode/decode entities from/into families.
 
 ``` swift
-var codingStrategy:​ CodingStrategy
+var codingStrategy: CodingStrategy
 ```
 
 Provide a custom implementation prior to encoding/decoding.
@@ -63,23 +63,23 @@ Defaults to `DefaultCodingStrategy`.
 ### `delegate`
 
 ``` swift
-var delegate:​ NexusEventDelegate?
+var delegate: NexusEventDelegate?
 ```
 
 ### `debugDescription`
 
 ``` swift
-var debugDescription:​ String
+var debugDescription: String
 ```
 
 ## Methods
 
-### `family(requires:​excludesAll:​)`
+### `family(requires:excludesAll:)`
 
 Create a family of entities (aka members) having 1 required components.
 
 ``` swift
-public func family<Comp1>(requires comp1:​ Comp1.Type, excludesAll excludedComponents:​ Component.Type) -> Family1<Comp1> where Comp1:​ Component
+public func family<Comp1>(requires comp1: Comp1.Type, excludesAll excludedComponents: Component.Type) -> Family1<Comp1> where Comp1: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -94,7 +94,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requires:​ Comp1.self)
+let family = nexus.family(requires: Comp1.self)
 // iterate each entity's components
 family.forEach { (comp1) in
   ...
@@ -109,19 +109,19 @@ family.forEach { (comp1) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 1 required components each.
 
-### `family(requiresAll:​_:​excludesAll:​)`
+### `family(requiresAll:_:excludesAll:)`
 
 Create a family of entities (aka members) having 2 required components.
 
 ``` swift
-public func family<Comp1, Comp2>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, excludesAll excludedComponents:​ Component.Type) -> Family2<Comp1, Comp2> where Comp1:​ Component, Comp2:​ Component
+public func family<Comp1, Comp2>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, excludesAll excludedComponents: Component.Type) -> Family2<Comp1, Comp2> where Comp1: Component, Comp2: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -136,7 +136,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2) in
   ...
@@ -151,20 +151,20 @@ family.forEach { (comp1, comp2) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 2 required components each.
 
-### `family(requiresAll:​_:​_:​excludesAll:​)`
+### `family(requiresAll:_:_:excludesAll:)`
 
 Create a family of entities (aka members) having 3 required components.
 
 ``` swift
-public func family<Comp1, Comp2, Comp3>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, _ comp3:​ Comp3.Type, excludesAll excludedComponents:​ Component.Type) -> Family3<Comp1, Comp2, Comp3> where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component
+public func family<Comp1, Comp2, Comp3>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, _ comp3: Comp3.Type, excludesAll excludedComponents: Component.Type) -> Family3<Comp1, Comp2, Comp3> where Comp1: Component, Comp2: Component, Comp3: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -179,7 +179,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self, Comp3.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self, Comp3.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2, comp3) in
   ...
@@ -194,21 +194,21 @@ family.forEach { (comp1, comp2, comp3) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ Component type 3 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - comp3: Component type 3 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 3 required components each.
 
-### `family(requiresAll:​_:​_:​_:​excludesAll:​)`
+### `family(requiresAll:_:_:_:excludesAll:)`
 
 Create a family of entities (aka members) having 4 required components.
 
 ``` swift
-public func family<Comp1, Comp2, Comp3, Comp4>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, _ comp3:​ Comp3.Type, _ comp4:​ Comp4.Type, excludesAll excludedComponents:​ Component.Type) -> Family4<Comp1, Comp2, Comp3, Comp4> where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component, Comp4:​ Component
+public func family<Comp1, Comp2, Comp3, Comp4>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, _ comp3: Comp3.Type, _ comp4: Comp4.Type, excludesAll excludedComponents: Component.Type) -> Family4<Comp1, Comp2, Comp3, Comp4> where Comp1: Component, Comp2: Component, Comp3: Component, Comp4: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -223,7 +223,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self, Comp3.self, Comp4.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self, Comp3.self, Comp4.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2, comp3, comp4) in
   ...
@@ -238,22 +238,22 @@ family.forEach { (comp1, comp2, comp3, comp4) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ Component type 4 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - comp3: Component type 3 required by members of this family.
+  - comp4: Component type 4 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 4 required components each.
 
-### `family(requiresAll:​_:​_:​_:​_:​excludesAll:​)`
+### `family(requiresAll:_:_:_:_:excludesAll:)`
 
 Create a family of entities (aka members) having 5 required components.
 
 ``` swift
-public func family<Comp1, Comp2, Comp3, Comp4, Comp5>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, _ comp3:​ Comp3.Type, _ comp4:​ Comp4.Type, _ comp5:​ Comp5.Type, excludesAll excludedComponents:​ Component.Type) -> Family5<Comp1, Comp2, Comp3, Comp4, Comp5> where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component, Comp4:​ Component, Comp5:​ Component
+public func family<Comp1, Comp2, Comp3, Comp4, Comp5>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, _ comp3: Comp3.Type, _ comp4: Comp4.Type, _ comp5: Comp5.Type, excludesAll excludedComponents: Component.Type) -> Family5<Comp1, Comp2, Comp3, Comp4, Comp5> where Comp1: Component, Comp2: Component, Comp3: Component, Comp4: Component, Comp5: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -268,7 +268,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2, comp3, comp4, comp5) in
   ...
@@ -283,23 +283,23 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ Component type 5 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - comp3: Component type 3 required by members of this family.
+  - comp4: Component type 4 required by members of this family.
+  - comp5: Component type 5 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 5 required components each.
 
-### `family(requiresAll:​_:​_:​_:​_:​_:​excludesAll:​)`
+### `family(requiresAll:_:_:_:_:_:excludesAll:)`
 
 Create a family of entities (aka members) having 6 required components.
 
 ``` swift
-public func family<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, _ comp3:​ Comp3.Type, _ comp4:​ Comp4.Type, _ comp5:​ Comp5.Type, _ comp6:​ Comp6.Type, excludesAll excludedComponents:​ Component.Type) -> Family6<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6> where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component, Comp4:​ Component, Comp5:​ Component, Comp6:​ Component
+public func family<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, _ comp3: Comp3.Type, _ comp4: Comp4.Type, _ comp5: Comp5.Type, _ comp6: Comp6.Type, excludesAll excludedComponents: Component.Type) -> Family6<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6> where Comp1: Component, Comp2: Component, Comp3: Component, Comp4: Component, Comp5: Component, Comp6: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -314,7 +314,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self, Comp6.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self, Comp6.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6) in
   ...
@@ -329,24 +329,24 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ Component type 5 required by members of this family.
-  - comp6:​ Component type 6 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - comp3: Component type 3 required by members of this family.
+  - comp4: Component type 4 required by members of this family.
+  - comp5: Component type 5 required by members of this family.
+  - comp6: Component type 6 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 6 required components each.
 
-### `family(requiresAll:​_:​_:​_:​_:​_:​_:​excludesAll:​)`
+### `family(requiresAll:_:_:_:_:_:_:excludesAll:)`
 
 Create a family of entities (aka members) having 7 required components.
 
 ``` swift
-public func family<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, _ comp3:​ Comp3.Type, _ comp4:​ Comp4.Type, _ comp5:​ Comp5.Type, _ comp6:​ Comp6.Type, _ comp7:​ Comp7.Type, excludesAll excludedComponents:​ Component.Type) -> Family7<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7> where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component, Comp4:​ Component, Comp5:​ Component, Comp6:​ Component, Comp7:​ Component
+public func family<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, _ comp3: Comp3.Type, _ comp4: Comp4.Type, _ comp5: Comp5.Type, _ comp6: Comp6.Type, _ comp7: Comp7.Type, excludesAll excludedComponents: Component.Type) -> Family7<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7> where Comp1: Component, Comp2: Component, Comp3: Component, Comp4: Component, Comp5: Component, Comp6: Component, Comp7: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -361,7 +361,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self, Comp6.self, Comp7.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self, Comp6.self, Comp7.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6, comp7) in
   ...
@@ -376,25 +376,25 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6, comp7) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ Component type 5 required by members of this family.
-  - comp6:​ Component type 6 required by members of this family.
-  - comp7:​ Component type 7 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - comp3: Component type 3 required by members of this family.
+  - comp4: Component type 4 required by members of this family.
+  - comp5: Component type 5 required by members of this family.
+  - comp6: Component type 6 required by members of this family.
+  - comp7: Component type 7 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 7 required components each.
 
-### `family(requiresAll:​_:​_:​_:​_:​_:​_:​_:​excludesAll:​)`
+### `family(requiresAll:_:_:_:_:_:_:_:excludesAll:)`
 
 Create a family of entities (aka members) having 8 required components.
 
 ``` swift
-public func family<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7, Comp8>(requiresAll comp1:​ Comp1.Type, _ comp2:​ Comp2.Type, _ comp3:​ Comp3.Type, _ comp4:​ Comp4.Type, _ comp5:​ Comp5.Type, _ comp6:​ Comp6.Type, _ comp7:​ Comp7.Type, _ comp8:​ Comp8.Type, excludesAll excludedComponents:​ Component.Type) -> Family8<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7, Comp8> where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component, Comp4:​ Component, Comp5:​ Component, Comp6:​ Component, Comp7:​ Component, Comp8:​ Component
+public func family<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7, Comp8>(requiresAll comp1: Comp1.Type, _ comp2: Comp2.Type, _ comp3: Comp3.Type, _ comp4: Comp4.Type, _ comp5: Comp5.Type, _ comp6: Comp6.Type, _ comp7: Comp7.Type, _ comp8: Comp8.Type, excludesAll excludedComponents: Component.Type) -> Family8<Comp1, Comp2, Comp3, Comp4, Comp5, Comp6, Comp7, Comp8> where Comp1: Component, Comp2: Component, Comp3: Component, Comp4: Component, Comp5: Component, Comp6: Component, Comp7: Component, Comp8: Component
 ```
 
 A family is a collection of entities with uniform component types per entity.
@@ -409,7 +409,7 @@ A family conforms to the `LazySequenceProtocol` and therefore can be accessed li
 **General usage**
 
 ``` swift
-let family = nexus.family(requiresAll:​ Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self, Comp6.self, Comp7.self, Comp8.self)
+let family = nexus.family(requiresAll: Comp1.self, Comp2.self, Comp3.self, Comp4.self, Comp5.self, Comp6.self, Comp7.self, Comp8.self)
 // iterate each entity's components
 family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6, comp7, comp8) in
   ...
@@ -424,187 +424,187 @@ family.forEach { (comp1, comp2, comp3, comp4, comp5, comp6, comp7, comp8) in
 
 #### Parameters
 
-  - comp1:​ Component type 1 required by members of this family.
-  - comp2:​ Component type 2 required by members of this family.
-  - comp3:​ Component type 3 required by members of this family.
-  - comp4:​ Component type 4 required by members of this family.
-  - comp5:​ Component type 5 required by members of this family.
-  - comp6:​ Component type 6 required by members of this family.
-  - comp7:​ Component type 7 required by members of this family.
-  - comp8:​ Component type 8 required by members of this family.
-  - excludedComponents:​ All component types that must not be assigned to an entity in this family.
+  - comp1: Component type 1 required by members of this family.
+  - comp2: Component type 2 required by members of this family.
+  - comp3: Component type 3 required by members of this family.
+  - comp4: Component type 4 required by members of this family.
+  - comp5: Component type 5 required by members of this family.
+  - comp6: Component type 6 required by members of this family.
+  - comp7: Component type 7 required by members of this family.
+  - comp8: Component type 8 required by members of this family.
+  - excludedComponents: All component types that must not be assigned to an entity in this family.
 
 #### Returns
 
 The family of entities having 8 required components each.
 
-### `has(componentId:​entityId:​)`
+### `has(componentId:entityId:)`
 
 ``` swift
-public final func has(componentId:​ ComponentIdentifier, entityId:​ EntityIdentifier) -> Bool
+public final func has(componentId: ComponentIdentifier, entityId: EntityIdentifier) -> Bool
 ```
 
-### `count(components:​)`
+### `count(components:)`
 
 ``` swift
-public final func count(components entityId:​ EntityIdentifier) -> Int
+public final func count(components entityId: EntityIdentifier) -> Int
 ```
 
-### `assign(component:​to:​)`
+### `assign(component:to:)`
 
 ``` swift
-public final func assign(component:​ Component, to entity:​ Entity)
+public final func assign(component: Component, to entity: Entity)
 ```
 
-### `assign(component:​to:​)`
+### `assign(component:to:)`
 
 ``` swift
-public final func assign<C>(component:​ C, to entity:​ Entity) where C:​ Component
+public final func assign<C>(component: C, to entity: Entity) where C: Component
 ```
 
-### `get(component:​for:​)`
+### `get(component:for:)`
 
 ``` swift
-@inlinable public final func get(component componentId:​ ComponentIdentifier, for entityId:​ EntityIdentifier) -> Component?
+@inlinable public final func get(component componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component?
 ```
 
-### `get(unsafeComponent:​for:​)`
+### `get(unsafeComponent:for:)`
 
 ``` swift
-@inlinable public final func get(unsafeComponent componentId:​ ComponentIdentifier, for entityId:​ EntityIdentifier) -> Component
+@inlinable public final func get(unsafeComponent componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component
 ```
 
-### `get(for:​)`
+### `get(for:)`
 
 ``` swift
-@inlinable public final func get<C>(for entityId:​ EntityIdentifier) -> C? where C:​ Component
+@inlinable public final func get<C>(for entityId: EntityIdentifier) -> C? where C: Component
 ```
 
-### `get(unsafeComponentFor:​)`
+### `get(unsafeComponentFor:)`
 
 ``` swift
-@inlinable public final func get<C>(unsafeComponentFor entityId:​ EntityIdentifier) -> C where C:​ Component
+@inlinable public final func get<C>(unsafeComponentFor entityId: EntityIdentifier) -> C where C: Component
 ```
 
-### `get(components:​)`
+### `get(components:)`
 
 ``` swift
-@inlinable public final func get(components entityId:​ EntityIdentifier) -> Set<ComponentIdentifier>?
+@inlinable public final func get(components entityId: EntityIdentifier) -> Set<ComponentIdentifier>?
 ```
 
-### `remove(component:​from:​)`
+### `remove(component:from:)`
 
 ``` swift
-@discardableResult public final func remove(component componentId:​ ComponentIdentifier, from entityId:​ EntityIdentifier) -> Bool
+@discardableResult public final func remove(component componentId: ComponentIdentifier, from entityId: EntityIdentifier) -> Bool
 ```
 
-### `removeAll(components:​)`
+### `removeAll(components:)`
 
 ``` swift
-@discardableResult public final func removeAll(components entityId:​ EntityIdentifier) -> Bool
+@discardableResult public final func removeAll(components entityId: EntityIdentifier) -> Bool
 ```
 
-### `get(componentId:​entityId:​)`
+### `get(componentId:entityId:)`
 
 ``` swift
-@inlinable public final func get<C>(componentId:​ ComponentIdentifier, entityId:​ EntityIdentifier) -> C? where C:​ Component
+@inlinable public final func get<C>(componentId: ComponentIdentifier, entityId: EntityIdentifier) -> C? where C: Component
 ```
 
-### `createEntity(using:​)`
+### `createEntity(using:)`
 
 Create an entity assigning one component.
 
 ``` swift
-@discardableResult public func createEntity(using builder:​ () -> Component) -> Entity
+@discardableResult public func createEntity(using builder: () -> Component) -> Entity
 ```
 
-Usage:​
+Usage:
 
 ``` 
 let newEntity = nexus.createEntity {
-   Position(x:​ 1, y:​ 2)
+   Position(x: 1, y: 2)
 }
 ```
 
 #### Parameters
 
-  - builder:​ The component builder.
+  - builder: The component builder.
 
 #### Returns
 
 The newly created entity with the provided component assigned.
 
-### `createEntity(using:​)`
+### `createEntity(using:)`
 
 Create an entity assigning multiple components.
 
 ``` swift
-@discardableResult public func createEntity(using builder:​ () -> [Component]) -> Entity
+@discardableResult public func createEntity(using builder: () -> [Component]) -> Entity
 ```
 
-Usage:​
+Usage:
 
 ``` 
 let newEntity = nexus.createEntity {
-   Position(x:​ 1, y:​ 2)
-   Name(name:​ "Some name")
+   Position(x: 1, y: 2)
+   Name(name: "Some name")
 }
 ```
 
 #### Parameters
 
-  - builder:​ The component builder.
+  - builder: The component builder.
 
 #### Returns
 
 The newly created entity with the provided components assigned.
 
-### `createEntities(count:​using:​)`
+### `createEntities(count:using:)`
 
 Create multiple entities assigning one component each.
 
 ``` swift
-@discardableResult public func createEntities(count:​ Int, using builder:​ (ComponentsBuilder.Context) -> Component) -> [Entity]
+@discardableResult public func createEntities(count: Int, using builder: (ComponentsBuilder.Context) -> Component) -> [Entity]
 ```
 
-Usage:​
+Usage:
 
 ``` 
-let newEntities = nexus.createEntities(count:​ 100) { ctx in
-   Velocity(a:​ Float(ctx.index))
+let newEntities = nexus.createEntities(count: 100) { ctx in
+   Velocity(a: Float(ctx.index))
 }
 ```
 
 #### Parameters
 
-  - count:​ The count of entities to create.
-  - builder:​ The component builder providing context.
+  - count: The count of entities to create.
+  - builder: The component builder providing context.
 
 #### Returns
 
 The newly created entities with the provided component assigned.
 
-### `createEntities(count:​using:​)`
+### `createEntities(count:using:)`
 
 Create multiple entities assigning multiple components each.
 
 ``` swift
-@discardableResult public func createEntities(count:​ Int, using builder:​ (ComponentsBuilder.Context) -> [Component]) -> [Entity]
+@discardableResult public func createEntities(count: Int, using builder: (ComponentsBuilder.Context) -> [Component]) -> [Entity]
 ```
 
-Usage:​
+Usage:
 
 ``` 
-let newEntities = nexus.createEntities(count:​ 100) { ctx in
-   Position(x:​ ctx.index, y:​ ctx.index)
-   Name(name:​ "\(ctx.index)")
+let newEntities = nexus.createEntities(count: 100) { ctx in
+   Position(x: ctx.index, y: ctx.index)
+   Name(name: "\(ctx.index)")
 }
 ```
 
 #### Parameters
 
-  - count:​ The count of entities to create.
-  - builder:​ The component builder providing context.
+  - count: The count of entities to create.
+  - builder: The component builder providing context.
 
 #### Returns
 
@@ -616,70 +616,70 @@ The newly created entities with the provided components assigned.
 @discardableResult public func createEntity() -> Entity
 ```
 
-### `createEntity(with:​)`
+### `createEntity(with:)`
 
 ``` swift
-@discardableResult public func createEntity(with components:​ Component) -> Entity
+@discardableResult public func createEntity(with components: Component) -> Entity
 ```
 
-### `createEntity(with:​)`
+### `createEntity(with:)`
 
 ``` swift
-@discardableResult public func createEntity<C>(with components:​ C) -> Entity where C:​ Collection, C.Element == Component
+@discardableResult public func createEntity<C>(with components: C) -> Entity where C: Collection, C.Element == Component
 ```
 
-### `exists(entity:​)`
+### `exists(entity:)`
 
 ``` swift
-public func exists(entity entityId:​ EntityIdentifier) -> Bool
+public func exists(entity entityId: EntityIdentifier) -> Bool
 ```
 
-### `entity(from:​)`
+### `entity(from:)`
 
 ``` swift
-public func entity(from entityId:​ EntityIdentifier) -> Entity
+public func entity(from entityId: EntityIdentifier) -> Entity
 ```
 
-### `destroy(entity:​)`
+### `destroy(entity:)`
 
 ``` swift
-@discardableResult public func destroy(entity:​ Entity) -> Bool
+@discardableResult public func destroy(entity: Entity) -> Bool
 ```
 
-### `destroy(entityId:​)`
+### `destroy(entityId:)`
 
 ``` swift
-@discardableResult public func destroy(entityId:​ EntityIdentifier) -> Bool
+@discardableResult public func destroy(entityId: EntityIdentifier) -> Bool
 ```
 
-### `canBecomeMember(_:​in:​)`
+### `canBecomeMember(_:in:)`
 
 ``` swift
-public func canBecomeMember(_ entity:​ Entity, in traits:​ FamilyTraitSet) -> Bool
+public func canBecomeMember(_ entity: Entity, in traits: FamilyTraitSet) -> Bool
 ```
 
-### `members(withFamilyTraits:​)`
+### `members(withFamilyTraits:)`
 
 ``` swift
-public func members(withFamilyTraits traits:​ FamilyTraitSet) -> UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Identifier>
+public func members(withFamilyTraits traits: FamilyTraitSet) -> UnorderedSparseSet<EntityIdentifier, EntityIdentifier.Identifier>
 ```
 
-### `isMember(_:​in:​)`
+### `isMember(_:in:)`
 
 ``` swift
-public func isMember(_ entity:​ Entity, in family:​ FamilyTraitSet) -> Bool
+public func isMember(_ entity: Entity, in family: FamilyTraitSet) -> Bool
 ```
 
-### `isMember(_:​in:​)`
+### `isMember(_:in:)`
 
 ``` swift
-public func isMember(_ entityId:​ EntityIdentifier, in family:​ FamilyTraitSet) -> Bool
+public func isMember(_ entityId: EntityIdentifier, in family: FamilyTraitSet) -> Bool
 ```
 
-### `isMember(entity:​inFamilyWithTraits:​)`
+### `isMember(entity:inFamilyWithTraits:)`
 
 ``` swift
-public func isMember(entity entityId:​ EntityIdentifier, inFamilyWithTraits traits:​ FamilyTraitSet) -> Bool
+public func isMember(entity entityId: EntityIdentifier, inFamilyWithTraits traits: FamilyTraitSet) -> Bool
 ```
 
 ### `clear()`
@@ -688,8 +688,8 @@ public func isMember(entity entityId:​ EntityIdentifier, inFamilyWithTraits tr
 public final func clear()
 ```
 
-### `single(_:​)`
+### `single(_:)`
 
 ``` swift
-public func single<S>(_ component:​ S.Type) -> Single<S> where S:​ SingleComponent
+public func single<S>(_ component: S.Type) -> Single<S> where S: SingleComponent
 ```

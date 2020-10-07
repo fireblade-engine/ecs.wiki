@@ -1,7 +1,7 @@
 # DefaultCodingStrategy
 
 ``` swift
-public struct DefaultCodingStrategy:​ CodingStrategy
+public struct DefaultCodingStrategy: CodingStrategy
 ```
 
 ## Inheritance
@@ -18,8 +18,8 @@ public init()
 
 ## Methods
 
-### `codingKey(for:​)`
+### `codingKey(for:)`
 
 ``` swift
-public func codingKey<C>(for componentType:​ C.Type) -> DynamicCodingKey where C:​ Component
+public func codingKey<C>(for componentType: C.Type) -> DynamicCodingKey where C: Component
 ```

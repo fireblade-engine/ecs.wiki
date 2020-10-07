@@ -11,7 +11,7 @@ public struct Context
 The index of the newly created entity.
 
 ``` swift
-let index:​ Int
+let index: Int
 ```
 
 This is **NOT** equal to the entity identifier.

@@ -1,7 +1,7 @@
 # ComponentAdded
 
 ``` swift
-public struct ComponentAdded:​ NexusEvent
+public struct ComponentAdded: NexusEvent
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct ComponentAdded:​ NexusEvent
 ### `component`
 
 ``` swift
-let component:​ ComponentIdentifier
+let component: ComponentIdentifier
 ```
 
 ### `toEntity`
 
 ``` swift
-let toEntity:​ EntityIdentifier
+let toEntity: EntityIdentifier
 ```

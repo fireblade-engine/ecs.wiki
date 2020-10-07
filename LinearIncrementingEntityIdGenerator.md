@@ -3,7 +3,7 @@
 **Linear incrementing entity id generator**
 
 ``` swift
-public struct LinearIncrementingEntityIdGenerator:​ EntityIdentifierGenerator
+public struct LinearIncrementingEntityIdGenerator: EntityIdentifierGenerator
 ```
 
 This entity id generator creates linearly incrementing entity ids
@@ -18,10 +18,10 @@ until all are in use. After that the free entities start at the lowest available
 
 ## Initializers
 
-### `init(startProviding:​)`
+### `init(startProviding:)`
 
 ``` swift
-@inlinable public init<EntityIds>(startProviding initialEntityIds:​ EntityIds) where EntityIds:​ BidirectionalCollection, EntityIds.Element == EntityIdentifier
+@inlinable public init<EntityIds>(startProviding initialEntityIds: EntityIds) where EntityIds: BidirectionalCollection, EntityIds.Element == EntityIdentifier
 ```
 
 ### `init()`
@@ -38,8 +38,8 @@ until all are in use. After that the free entities start at the lowest available
 @inline(__always) public func nextId() -> EntityIdentifier
 ```
 
-### `markUnused(entityId:​)`
+### `markUnused(entityId:)`
 
 ``` swift
-@inline(__always) public func markUnused(entityId:​ EntityIdentifier)
+@inline(__always) public func markUnused(entityId: EntityIdentifier)
 ```

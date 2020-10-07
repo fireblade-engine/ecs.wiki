@@ -1,7 +1,7 @@
 # DynamicCodingKey
 
 ``` swift
-public struct DynamicCodingKey:​ CodingKey
+public struct DynamicCodingKey: CodingKey
 ```
 
 ## Inheritance
@@ -10,16 +10,16 @@ public struct DynamicCodingKey:​ CodingKey
 
 ## Initializers
 
-### `init?(intValue:​)`
+### `init?(intValue:)`
 
 ``` swift
-public init?(intValue:​ Int)
+public init?(intValue: Int)
 ```
 
-### `init?(stringValue:​)`
+### `init?(stringValue:)`
 
 ``` swift
-public init?(stringValue:​ String)
+public init?(stringValue: String)
 ```
 
 ## Properties
@@ -27,11 +27,11 @@ public init?(stringValue:​ String)
 ### `intValue`
 
 ``` swift
-var intValue:​ Int?
+var intValue: Int?
 ```
 
 ### `stringValue`
 
 ``` swift
-var stringValue:​ String
+var stringValue: String
 ```

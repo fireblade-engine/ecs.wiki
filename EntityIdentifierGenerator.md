@@ -13,7 +13,7 @@ You should strive to keep entity ids tightly packed around `EntityIdentifier.Ide
 
 ## Requirements
 
-## nextId()
+### nextId()
 
 Provides the next unused entity identifier.
 
@@ -23,16 +23,16 @@ func nextId() -> EntityIdentifier
 
 The provided entity identifier must be unique during runtime.
 
-## markUnused(entityId:​)
+### markUnused(entityId:​)
 
 Marks the given entity identifier as free and ready for re-use.
 
 ``` swift
-func markUnused(entityId:​ EntityIdentifier)
+func markUnused(entityId: EntityIdentifier)
 ```
 
 Unused entity identifiers will again be provided with `nextId()`.
 
-### Parameters
+#### Parameters
 
-  - entityId:​ The entity id to be marked as unused.
+  - entityId: The entity id to be marked as unused.

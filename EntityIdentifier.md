@@ -26,22 +26,22 @@ Provides 4294967295 unique identifiers.
 
 ## Initializers
 
-### `init(_:​)`
+### `init(_:)`
 
 ``` swift
-@inlinable public init(_ id:​ Identifier)
+@inlinable public init(_ id: Identifier)
 ```
 
-### `init(rawValue:​)`
+### `init(rawValue:)`
 
 ``` swift
-@inlinable public init(rawValue:​ Identifier)
+@inlinable public init(rawValue: Identifier)
 ```
 
-### `init(integerLiteral:​)`
+### `init(integerLiteral:)`
 
 ``` swift
-public init(integerLiteral value:​ Identifier)
+public init(integerLiteral value: Identifier)
 ```
 
 ## Properties
@@ -51,7 +51,7 @@ public init(integerLiteral value:​ Identifier)
 The entity identifier.
 
 ``` swift
-let id:​ Identifier
+let id: Identifier
 ```
 
 ### `rawValue`
@@ -59,7 +59,7 @@ let id:​ Identifier
 The entity identifier represented as a raw value.
 
 ``` swift
-var rawValue:​ Identifier
+var rawValue: Identifier
 ```
 
 ### `invalid`
@@ -77,7 +77,7 @@ Used to represent an invalid entity identifier.
 Provides the entity identifier as an index
 
 ``` swift
-var index:​ Int
+var index: Int
 ```
 
 This is a convenience property for collection indexing and does not represent the raw identifier.

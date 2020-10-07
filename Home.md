@@ -1,14 +1,14 @@
 # Types
 
   - [DynamicCodingKey](./DynamicCodingKey)
-  - [ComponentIdentifier](./ComponentIdentifier):​
+  - [ComponentIdentifier](./ComponentIdentifier):
     Identifies a component by it's meta type
-  - [Entity](./Entity):​
+  - [Entity](./Entity):
     **Entity**
   - [Entity.ComponentsIterator](./Entity_ComponentsIterator)
-  - [EntityIdentifier](./EntityIdentifier):​
+  - [EntityIdentifier](./EntityIdentifier):
     **EntityIdentifier**
-  - [LinearIncrementingEntityIdGenerator](./LinearIncrementingEntityIdGenerator):​
+  - [LinearIncrementingEntityIdGenerator](./LinearIncrementingEntityIdGenerator):
     **Linear incrementing entity id generator**
   - [Family](./Family)
   - [Family.ComponentsIterator](./Family_ComponentsIterator)
@@ -24,8 +24,8 @@
   - [Requires6](./Requires6)
   - [Requires7](./Requires7)
   - [Requires8](./Requires8)
-  - [StringHashing](./StringHashing):​
-    <https:​//stackoverflow.com/a/52440609>
+  - [StringHashing](./StringHashing):
+    <https://stackoverflow.com/a/52440609>
   - [ManagedContiguousArray](./ManagedContiguousArray)
   - [ComponentsBuilderPreview](./ComponentsBuilderPreview)
   - [ComponentsBuilder.Context](./ComponentsBuilder_Context)
@@ -40,16 +40,16 @@
   - [ChildAdded](./ChildAdded)
   - [ChildRemoved](./ChildRemoved)
   - [Single](./Single)
-  - [UnorderedSparseSet](./UnorderedSparseSet):​
+  - [UnorderedSparseSet](./UnorderedSparseSet):
     An (unordered) sparse set.
   - [UnorderedSparseSet.ElementIterator](./UnorderedSparseSet_ElementIterator)
 
 # Protocols
 
   - [CodingStrategy](./CodingStrategy)
-  - [Component](./Component):​
+  - [Component](./Component):
     **Component**
-  - [EntityIdentifierGenerator](./EntityIdentifierGenerator):​
+  - [EntityIdentifierGenerator](./EntityIdentifierGenerator):
     **Entity Identifier Generator**
   - [TopLevelEncoder](./TopLevelEncoder)
   - [TopLevelDecoder](./TopLevelDecoder)
@@ -70,7 +70,7 @@
 
 # Global Typealiases
 
-  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):​
+  - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):
     A default entity identifier generator implementation.
   - [FamilyMemberBuilder](./FamilyMemberBuilder)
   - [Family1](./Family1)
@@ -81,17 +81,17 @@
   - [Family6](./Family6)
   - [Family7](./Family7)
   - [Family8](./Family8)
-  - [EntityComponentHash](./EntityComponentHash):​
+  - [EntityComponentHash](./EntityComponentHash):
     entity id ^ component identifier hash
-  - [ComponentTypeHash](./ComponentTypeHash):​
+  - [ComponentTypeHash](./ComponentTypeHash):
     component object identifier hash value
   - [ComponentsBuilder](./ComponentsBuilder)
 
 # Global Functions
 
-  - [hash(combine:​\_:​)](./hash\(combine:​_:​\)):​
-    Calculates the combined hash of two values. This implementation is based on boost:​:​hash\_combine.
+  - [hash(combine:​\_:​)](./hash\(combine:_:\)):
+    Calculates the combined hash of two values. This implementation is based on boost::hash\_combine.
     Will always produce the same result for the same combination of seed and value during the single run of a program.
-  - [hash(combine:​)](./hash\(combine:​\)):​
-    Calculates the combined hash value of the elements. This implementation is based on boost:​:​hash\_range.
+  - [hash(combine:​)](./hash\(combine:\)):
+    Calculates the combined hash value of the elements. This implementation is based on boost::hash\_range.
     Is sensitive to the order of the elements.

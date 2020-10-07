@@ -19,5 +19,5 @@ public typealias Identifier = Int
 ### `id`
 
 ``` swift
-let id:​ Identifier
+let id: Identifier
 ```

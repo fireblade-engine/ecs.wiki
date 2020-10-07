@@ -1,7 +1,7 @@
 # Requires3
 
 ``` swift
-public struct Requires3<Comp1, Comp2, Comp3>:​ FamilyRequirementsManaging where Comp1:​ Component, Comp2:​ Component, Comp3:​ Component
+public struct Requires3<Comp1, Comp2, Comp3>: FamilyRequirementsManaging where Comp1: Component, Comp2: Component, Comp3: Component
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct Requires3<Comp1, Comp2, Comp3>:​ FamilyRequirementsManaging wher
 
 ## Initializers
 
-### `init(_:​)`
+### `init(_:)`
 
 ``` swift
-public init(_ components:​ (Comp1.Type, Comp2.Type, Comp3.Type))
+public init(_ components: (Comp1.Type, Comp2.Type, Comp3.Type))
 ```
 
 ## Properties
@@ -21,25 +21,25 @@ public init(_ components:​ (Comp1.Type, Comp2.Type, Comp3.Type))
 ### `componentTypes`
 
 ``` swift
-let componentTypes:​ [Component.Type]
+let componentTypes: [Component.Type]
 ```
 
 ## Methods
 
-### `components(nexus:​entityId:​)`
+### `components(nexus:entityId:)`
 
 ``` swift
-public static func components(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Comp1, Comp2, Comp3)
+public static func components(nexus: Nexus, entityId: EntityIdentifier) -> (Comp1, Comp2, Comp3)
 ```
 
-### `entityAndComponents(nexus:​entityId:​)`
+### `entityAndComponents(nexus:entityId:)`
 
 ``` swift
-public static func entityAndComponents(nexus:​ Nexus, entityId:​ EntityIdentifier) -> (Entity, Comp1, Comp2, Comp3)
+public static func entityAndComponents(nexus: Nexus, entityId: EntityIdentifier) -> (Entity, Comp1, Comp2, Comp3)
 ```
 
-### `createMember(nexus:​components:​)`
+### `createMember(nexus:components:)`
 
 ``` swift
-public static func createMember(nexus:​ Nexus, components:​ (Comp1, Comp2, Comp3)) -> Entity
+public static func createMember(nexus: Nexus, components: (Comp1, Comp2, Comp3)) -> Entity
 ```

@@ -1,7 +1,7 @@
 # UnorderedSparseSet.ElementIterator
 
 ``` swift
-public struct ElementIterator:​ IteratorProtocol
+public struct ElementIterator: IteratorProtocol
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct ElementIterator:​ IteratorProtocol
 
 ## Initializers
 
-### `init(_:​)`
+### `init(_:)`
 
 ``` swift
-public init(_ sparseSet:​ UnorderedSparseSet<Element, Key>)
+public init(_ sparseSet: UnorderedSparseSet<Element, Key>)
 ```
 
 ## Methods
