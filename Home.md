@@ -10,6 +10,29 @@
     **EntityIdentifier**
   - [LinearIncrementingEntityIdGenerator](./LinearIncrementingEntityIdGenerator):
     **Linear incrementing entity id generator**
+  - [ComponentInstanceProvider](./ComponentInstanceProvider):
+    This component provider always returns the same instance of the component. The instance
+    is passed to the provider at initialisation.
+  - [ComponentTypeProvider](./ComponentTypeProvider):
+    This component provider always returns a new instance of a component. An instance
+    is created when requested and is of the type passed in to the initializer.
+  - [ComponentSingletonProvider](./ComponentSingletonProvider):
+    This component provider always returns the same instance of the component. The instance
+    is created when first required and is of the type passed in to the initializer.
+  - [DynamicComponentProvider](./DynamicComponentProvider):
+    This component provider calls a function to get the component instance. The function must
+    return a single component of the appropriate type.
+  - [DynamicComponentProvider.Closure](./DynamicComponentProvider_Closure):
+    Wrapper for closure to make it hashable via ObjectIdentifier
+  - [EntityState](./EntityState):
+    Represents a state for an EntityStateMachine. The state contains any number of ComponentProviders which
+    are used to add components to the entity when this state is entered.
+  - [StateComponentMapping](./StateComponentMapping):
+    Used by the EntityState class to create the mappings of components to providers via a fluent interface.
+  - [EntityStateMachine](./EntityStateMachine):
+    This is a state machine for an entity. The state machine manages a set of states,
+    each of which has a set of component providers. When the state machine changes the state, it removes
+    components associated with the previous state and adds components associated with the new state.
   - [Family](./Family)
   - [Family.ComponentsIterator](./Family_ComponentsIterator)
   - [Family.EntityIterator](./Family_EntityIterator)
@@ -51,6 +74,14 @@
     **Component**
   - [EntityIdentifierGenerator](./EntityIdentifierGenerator):
     **Entity Identifier Generator**
+  - [DefaultInitializable](./DefaultInitializable):
+    Requires initializer with default values.
+    In case of component - makes sure it can be instantiated by component provider
+  - [ComponentProvider](./ComponentProvider):
+    This is the Interface for component providers. Component providers are used to supply components
+    for states within an EntityStateMachine. FirebladeECS includes three standard component providers,
+    ComponentTypeProvider, ComponentInstanceProvider and ComponentSingletonProvider. Developers
+    may wish to create more.
   - [TopLevelEncoder](./TopLevelEncoder)
   - [TopLevelDecoder](./TopLevelDecoder)
   - [FamilyDecoding](./FamilyDecoding)
@@ -72,6 +103,7 @@
 
   - [DefaultEntityIdGenerator](./DefaultEntityIdGenerator):
     A default entity identifier generator implementation.
+  - [ComponentInitializable](./ComponentInitializable)
   - [FamilyMemberBuilder](./FamilyMemberBuilder)
   - [Family1](./Family1)
   - [Family2](./Family2)
