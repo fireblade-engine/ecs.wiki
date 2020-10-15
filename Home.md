@@ -52,6 +52,7 @@
   - [ManagedContiguousArray](./ManagedContiguousArray)
   - [ComponentsBuilderPreview](./ComponentsBuilderPreview)
   - [ComponentsBuilder.Context](./ComponentsBuilder_Context)
+  - [Nexus.EntitiesIterator](./Nexus_EntitiesIterator)
   - [Nexus](./Nexus)
   - [DefaultCodingStrategy](./DefaultCodingStrategy)
   - [EntityCreated](./EntityCreated)

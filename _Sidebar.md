@@ -33,6 +33,7 @@
   - [LinearIncrementingEntityIdGenerator](./LinearIncrementingEntityIdGenerator)
   - [ManagedContiguousArray](./ManagedContiguousArray)
   - [Nexus](./Nexus)
+  - [Nexus.EntitiesIterator](./Nexus.EntitiesIterator)
   - [Requires1](./Requires1)
   - [Requires2](./Requires2)
   - [Requires3](./Requires3)

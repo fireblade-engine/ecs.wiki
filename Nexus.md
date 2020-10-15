@@ -628,6 +628,16 @@ The newly created entities with the provided components assigned.
 @discardableResult public func createEntity<C>(with components: C) -> Entity where C: Collection, C.Element == Component
 ```
 
+### `makeEntitiesIterator()`
+
+Creates an iterator over all entities in the nexus.
+
+``` swift
+public func makeEntitiesIterator() -> EntitiesIterator
+```
+
+Entity order is not guaranteed to stay the same over iterations.
+
 ### `exists(entity:)`
 
 ``` swift
