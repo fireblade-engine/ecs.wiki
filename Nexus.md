@@ -453,37 +453,43 @@ public final func count(components entityId: EntityIdentifier) -> Int
 ### `assign(component:to:)`
 
 ``` swift
-public final func assign(component: Component, to entity: Entity)
+@discardableResult public final func assign(component: Component, to entity: Entity) -> Bool
 ```
 
 ### `assign(component:to:)`
 
 ``` swift
-public final func assign<C>(component: C, to entity: Entity) where C: Component
+@discardableResult public final func assign<C>(component: C, to entity: Entity) -> Bool where C: Component
 ```
 
-### `get(component:for:)`
+### `get(safe:for:)`
 
 ``` swift
-@inlinable public final func get(component componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component?
+@inlinable public final func get(safe componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component?
 ```
 
-### `get(unsafeComponent:for:)`
+### `get(unsafe:for:)`
 
 ``` swift
-@inlinable public final func get(unsafeComponent componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component
+@inlinable public final func get(unsafe componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> Component
 ```
 
-### `get(for:)`
+### `get(safe:for:)`
 
 ``` swift
-@inlinable public final func get<C>(for entityId: EntityIdentifier) -> C? where C: Component
+@inlinable public final func get<C>(safe componentId: ComponentIdentifier, for entityId: EntityIdentifier) -> C? where C: Component
 ```
 
-### `get(unsafeComponentFor:)`
+### `get(safe:)`
 
 ``` swift
-@inlinable public final func get<C>(unsafeComponentFor entityId: EntityIdentifier) -> C where C: Component
+@inlinable public final func get<C>(safe entityId: EntityIdentifier) -> C? where C: Component
+```
+
+### `get(unsafe:)`
+
+``` swift
+@inlinable public final func get<C>(unsafe entityId: EntityIdentifier) -> C where C: Component
 ```
 
 ### `get(components:)`
@@ -502,12 +508,6 @@ public final func assign<C>(component: C, to entity: Entity) where C: Component
 
 ``` swift
 @discardableResult public final func removeAll(components entityId: EntityIdentifier) -> Bool
-```
-
-### `get(componentId:entityId:)`
-
-``` swift
-@inlinable public final func get<C>(componentId: ComponentIdentifier, entityId: EntityIdentifier) -> C? where C: Component
 ```
 
 ### `createEntity(using:)`

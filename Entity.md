@@ -79,6 +79,40 @@ var debugDescription: String
 @inlinable public func get<A, B, C>(components _: A.Type, _: B.Type, _: C.Type) -> (A?, B?, C?) where A: Component, B: Component, C: Component
 ```
 
+### `get(valueAt:)`
+
+Get the value of a component using the key Path to the property in the component.
+
+``` swift
+@inlinable public func get<Comp, Value>(valueAt componentKeyPath: KeyPath<Comp, Value>) -> Value where Comp: Component
+```
+
+#### Parameters
+
+  - componentKeyPath: The `KeyPath` to the property of the given component.
+
+### `set(value:for:)`
+
+Set the value of a component using the key path to the property in the component.
+
+``` swift
+@inlinable @discardableResult public func set<Comp, Value>(value newValue: Value, for componentKeyPath: ReferenceWritableKeyPath<Comp, Value>) -> Bool where Comp: Component & DefaultInitializable
+```
+
+**Behavior:**
+
+  - If `Comp` is a component type that is currently *not* assigned to this entity,
+    a new instance of `Comp` will be default initialized and `newValue` will be set at the given keyPath.
+
+#### Parameters
+
+  - newValue: The value to set.
+  - componentKeyPath: The `ReferenceWritableKeyPath` to the property of the given component.
+
+#### Returns
+
+Returns true if an action was performed, false otherwise.
+
 ### `has(_:)`
 
 Checks if a component with given type is assigned to this entity.
