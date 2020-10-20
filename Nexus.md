@@ -462,6 +462,12 @@ public final func count(components entityId: EntityIdentifier) -> Int
 @discardableResult public final func assign<C>(component: C, to entity: Entity) -> Bool where C: Component
 ```
 
+### `assign(components:to:)`
+
+``` swift
+@discardableResult public final func assign<C>(components: C, to entity: Entity) -> Bool where C: Collection, C.Element == Component
+```
+
 ### `get(safe:for:)`
 
 ``` swift

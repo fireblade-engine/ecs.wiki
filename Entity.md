@@ -87,6 +87,22 @@ Get the value of a component using the key Path to the property in the component
 @inlinable public func get<Comp, Value>(valueAt componentKeyPath: KeyPath<Comp, Value>) -> Value where Comp: Component
 ```
 
+A `Comp` instance must be assigned to this entity\!
+
+#### Parameters
+
+  - componentKeyPath: The `KeyPath` to the property of the given component.
+
+### `get(valueAt:)`
+
+Get the value of a component using the key Path to the property in the component.
+
+``` swift
+@inlinable public func get<Comp, Value>(valueAt componentKeyPath: KeyPath<Comp, Value?>) -> Value? where Comp: Component
+```
+
+A `Comp` instance must be assigned to this entity\!
+
 #### Parameters
 
   - componentKeyPath: The `KeyPath` to the property of the given component.
@@ -112,6 +128,46 @@ Set the value of a component using the key path to the property in the component
 #### Returns
 
 Returns true if an action was performed, false otherwise.
+
+### `set(value:for:)`
+
+Set the value of a component using the key path to the property in the component.
+
+``` swift
+@inlinable @discardableResult public func set<Comp, Value>(value newValue: Value?, for componentKeyPath: ReferenceWritableKeyPath<Comp, Value?>) -> Bool where Comp: Component & DefaultInitializable
+```
+
+**Behavior:**
+
+  - If `Comp` is a component type that is currently *not* assigned to this entity,
+    a new instance of `Comp` will be default initialized and `newValue` will be set at the given keyPath.
+
+#### Parameters
+
+  - newValue: The value to set.
+  - componentKeyPath: The `ReferenceWritableKeyPath` to the property of the given component.
+
+#### Returns
+
+Returns true if an action was performed, false otherwise.
+
+### `createEntity()`
+
+``` swift
+@discardableResult public func createEntity() -> Entity
+```
+
+### `createEntity(with:)`
+
+``` swift
+@discardableResult public func createEntity(with components: Component) -> Entity
+```
+
+### `createEntity(with:)`
+
+``` swift
+@discardableResult public func createEntity<C>(with components: C) -> Entity where C: Collection, C.Element == Component
+```
 
 ### `has(_:)`
 
@@ -173,6 +229,12 @@ Add a typed component to this entity.
 
   - component: the typed component.
 
+### `assign(_:)`
+
+``` swift
+@discardableResult public func assign<C>(_ components: C) -> Entity where C: Collection, C.Element == Component
+```
+
 ### `remove(_:)`
 
 Remove a component from this entity.
@@ -231,14 +293,6 @@ Returns an iterator over all components of this entity.
 
 ``` swift
 @inlinable public func makeComponentsIterator() -> ComponentsIterator
-```
-
-### `allComponents()`
-
-Returns a sequence of all componenents of this entity.
-
-``` swift
-@inlinable public func allComponents() -> AnySequence<Component>
 ```
 
 ### `==(lhs:rhs:)`
