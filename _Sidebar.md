@@ -1,8 +1,6 @@
 <details>
 <summary>Types</summary>
 
-  - [ChildAdded](./ChildAdded)
-  - [ChildRemoved](./ChildRemoved)
   - [ComponentAdded](./ComponentAdded)
   - [ComponentIdentifier](./ComponentIdentifier)
   - [ComponentInstanceProvider](./ComponentInstanceProvider)

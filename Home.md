@@ -61,8 +61,6 @@
   - [ComponentRemoved](./ComponentRemoved)
   - [FamilyMemberAdded](./FamilyMemberAdded)
   - [FamilyMemberRemoved](./FamilyMemberRemoved)
-  - [ChildAdded](./ChildAdded)
-  - [ChildRemoved](./ChildRemoved)
   - [Single](./Single)
   - [UnorderedSparseSet](./UnorderedSparseSet):
     An (unordered) sparse set.

@@ -595,7 +595,7 @@ The newly created entities with the provided component assigned.
 Create multiple entities assigning multiple components each.
 
 ``` swift
-@discardableResult public func createEntities(count: Int, using builder: (ComponentsBuilder.Context) -> [Component]) -> [Entity]
+@discardableResult public func createEntities(count: Int, using builder: (ComponentsBuilder.Context) -> [Component] = { _ in [] }) -> [Entity]
 ```
 
 Usage:
